@@ -1,0 +1,31 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2025-07-14 12:23:51 --> 404 Page Not Found: Fonts/font-awesome
+ERROR - 2025-07-14 12:23:51 --> 404 Page Not Found: Fonts/flaticon
+ERROR - 2025-07-14 12:23:51 --> 404 Page Not Found: Fonts/bootstrap-icons
+ERROR - 2025-07-14 12:23:51 --> 404 Page Not Found: Fonts/linearicons
+ERROR - 2025-07-14 12:23:51 --> 404 Page Not Found: Img/logos
+ERROR - 2025-07-14 12:23:52 --> 404 Page Not Found: Img/logos
+ERROR - 2025-07-14 12:23:52 --> 404 Page Not Found: Img/favicon.ico
+ERROR - 2025-07-14 12:25:18 --> 404 Page Not Found: Fonts/bootstrap-icons
+ERROR - 2025-07-14 12:25:18 --> 404 Page Not Found: Img/logos
+ERROR - 2025-07-14 12:25:18 --> 404 Page Not Found: Fonts/font-awesome
+ERROR - 2025-07-14 12:25:18 --> 404 Page Not Found: Fonts/linearicons
+ERROR - 2025-07-14 12:25:18 --> 404 Page Not Found: Fonts/flaticon
+ERROR - 2025-07-14 12:25:18 --> 404 Page Not Found: Img/logos
+ERROR - 2025-07-14 12:25:18 --> 404 Page Not Found: Img/favicon.ico
+ERROR - 2025-07-14 12:27:32 --> 404 Page Not Found: Fonts/flaticon
+ERROR - 2025-07-14 12:27:32 --> 404 Page Not Found: Fonts/font-awesome
+ERROR - 2025-07-14 12:27:32 --> 404 Page Not Found: Fonts/bootstrap-icons
+ERROR - 2025-07-14 12:27:32 --> 404 Page Not Found: Fonts/linearicons
+ERROR - 2025-07-14 12:27:32 --> 404 Page Not Found: Img/logos
+ERROR - 2025-07-14 12:31:17 --> 404 Page Not Found: Assets/images
+ERROR - 2025-07-14 12:31:17 --> 404 Page Not Found: Assets/images
+ERROR - 2025-07-14 12:31:17 --> 404 Page Not Found: Assets/images
+ERROR - 2025-07-14 12:31:24 --> 404 Page Not Found: Assets/images
+ERROR - 2025-07-14 12:31:25 --> 404 Page Not Found: Assets/images
+ERROR - 2025-07-14 12:31:28 --> 404 Page Not Found: Assets/images
+ERROR - 2025-07-14 12:31:28 --> 404 Page Not Found: Assets/images
+ERROR - 2025-07-14 12:31:28 --> 404 Page Not Found: Assets/images
+ERROR - 2025-07-14 12:32:03 --> 404 Page Not Found: Assets/images
+ERROR - 2025-07-14 12:32:03 --> 404 Page Not Found: Assets/images

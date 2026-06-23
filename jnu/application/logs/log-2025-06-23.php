@@ -1,0 +1,209 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2025-06-23 01:37:25 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2025-06-23 01:37:26 --> 404 Page Not Found: Otherphp/index
+ERROR - 2025-06-23 02:09:26 --> 404 Page Not Found: Donatephp/index
+ERROR - 2025-06-23 02:46:56 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-06-23 05:05:57 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2025-06-23 05:05:58 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2025-06-23 05:38:16 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-06-23 05:47:56 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-06-23 05:47:59 --> 404 Page Not Found: Back/index
+ERROR - 2025-06-23 05:48:04 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-06-23 05:48:05 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 108
+ERROR - 2025-06-23 05:48:23 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-06-23 05:48:29 --> 404 Page Not Found: Wwwvtindiacom/index
+ERROR - 2025-06-23 07:12:41 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-06-23 07:12:41 --> 404 Page Not Found: Wp-includes/pomo
+ERROR - 2025-06-23 07:12:41 --> 404 Page Not Found: Wp-admin/images
+ERROR - 2025-06-23 07:12:41 --> 404 Page Not Found: Wp-admin/includes
+ERROR - 2025-06-23 07:12:41 --> 404 Page Not Found: Wp-includes/block-bindings.php
+ERROR - 2025-06-23 07:12:42 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-06-23 07:12:42 --> 404 Page Not Found: Wp-admin/maint
+ERROR - 2025-06-23 07:12:42 --> 404 Page Not Found: Wp-includes/css
+ERROR - 2025-06-23 07:12:42 --> 404 Page Not Found: Files/css_compare.php
+ERROR - 2025-06-23 07:12:42 --> 404 Page Not Found: Wp-includes/class-json-ajax-session.php
+ERROR - 2025-06-23 07:12:42 --> 404 Page Not Found: Wp-includes/0.php
+ERROR - 2025-06-23 07:12:43 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-06-23 07:12:43 --> 404 Page Not Found: Wp-includes/about.php
+ERROR - 2025-06-23 07:12:43 --> 404 Page Not Found: Wp-admin/maint
+ERROR - 2025-06-23 07:12:43 --> 404 Page Not Found: Wp-admin/includes
+ERROR - 2025-06-23 07:12:43 --> 404 Page Not Found: Wp-content/uploads
+ERROR - 2025-06-23 07:12:44 --> 404 Page Not Found: Uploads/update_with_pics.php
+ERROR - 2025-06-23 07:12:44 --> 404 Page Not Found: Wp-admin/includes
+ERROR - 2025-06-23 07:12:44 --> 404 Page Not Found: Wp-admin/maint
+ERROR - 2025-06-23 07:12:44 --> 404 Page Not Found: Wp-admin/includes
+ERROR - 2025-06-23 07:12:44 --> 404 Page Not Found: Uploads/upload.php
+ERROR - 2025-06-23 07:12:44 --> 404 Page Not Found: Wp-includes/class-wp-simplepie-sanitize-kses-stream.php
+ERROR - 2025-06-23 07:12:45 --> 404 Page Not Found: Wp-includes/prayer_intentions.php
+ERROR - 2025-06-23 07:12:45 --> 404 Page Not Found: Wp-includes/fonts
+ERROR - 2025-06-23 07:12:45 --> 404 Page Not Found: Wp-admin/includes
+ERROR - 2025-06-23 07:12:45 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-06-23 07:12:45 --> 404 Page Not Found: Wp-includes/cof.php
+ERROR - 2025-06-23 07:12:45 --> 404 Page Not Found: Wp-admin/includes
+ERROR - 2025-06-23 07:12:46 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-06-23 07:12:46 --> 404 Page Not Found: Wp-admin/maint
+ERROR - 2025-06-23 07:12:46 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-06-23 07:12:46 --> 404 Page Not Found: Wp-admin/maint
+ERROR - 2025-06-23 07:12:46 --> 404 Page Not Found: Wp-admin/maint
+ERROR - 2025-06-23 07:12:47 --> 404 Page Not Found: Wp-content/upgrade
+ERROR - 2025-06-23 07:12:47 --> 404 Page Not Found: Wp-admin/includes
+ERROR - 2025-06-23 07:12:47 --> 404 Page Not Found: Wp-includes/pomo
+ERROR - 2025-06-23 07:12:47 --> 404 Page Not Found: Images/test.php
+ERROR - 2025-06-23 07:12:47 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-06-23 07:12:48 --> 404 Page Not Found: Wp-admin/images
+ERROR - 2025-06-23 07:12:49 --> 404 Page Not Found: Wp-admin/js
+ERROR - 2025-06-23 07:12:49 --> 404 Page Not Found: Wp-includes/Text
+ERROR - 2025-06-23 07:12:50 --> 404 Page Not Found: Wp-content/uploads
+ERROR - 2025-06-23 07:12:51 --> 404 Page Not Found: Wp-content/languages
+ERROR - 2025-06-23 07:12:51 --> 404 Page Not Found: Wp-includes/widgets
+ERROR - 2025-06-23 07:12:52 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-06-23 07:12:53 --> 404 Page Not Found: Wp-content/uploads
+ERROR - 2025-06-23 07:12:53 --> 404 Page Not Found: Wp-includes/css
+ERROR - 2025-06-23 07:12:54 --> 404 Page Not Found: Wp-admin/includes
+ERROR - 2025-06-23 07:12:55 --> 404 Page Not Found: Wp-includes/wp-admin-css.php
+ERROR - 2025-06-23 07:12:56 --> 404 Page Not Found: Wp-content/upgrade
+ERROR - 2025-06-23 07:12:56 --> 404 Page Not Found: Wp-includes/Text
+ERROR - 2025-06-23 07:12:57 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-06-23 07:12:58 --> 404 Page Not Found: Wp-includes/davoeqyv.php
+ERROR - 2025-06-23 07:12:59 --> 404 Page Not Found: Wp-includes/js
+ERROR - 2025-06-23 07:12:59 --> 404 Page Not Found: Wp-includes/block-template-utils.php
+ERROR - 2025-06-23 07:12:59 --> 404 Page Not Found: Wp-includes/fonts
+ERROR - 2025-06-23 07:13:00 --> 404 Page Not Found: Wp-admin/maint
+ERROR - 2025-06-23 07:13:00 --> 404 Page Not Found: Wp-includes/wp-2019.php
+ERROR - 2025-06-23 07:13:00 --> 404 Page Not Found: Wp-includes/Text
+ERROR - 2025-06-23 07:13:00 --> 404 Page Not Found: Images/up.php
+ERROR - 2025-06-23 07:13:00 --> 404 Page Not Found: Wp-includes/link-template-git.php
+ERROR - 2025-06-23 07:13:00 --> 404 Page Not Found: Wp-admin/images
+ERROR - 2025-06-23 07:13:01 --> 404 Page Not Found: Wp-content/uploads
+ERROR - 2025-06-23 07:13:01 --> 404 Page Not Found: Wp-includes/PHPMailer
+ERROR - 2025-06-23 07:13:01 --> 404 Page Not Found: Wp-includes/widgets
+ERROR - 2025-06-23 07:13:01 --> 404 Page Not Found: Wp-admin/includes
+ERROR - 2025-06-23 07:13:01 --> 404 Page Not Found: Wp-admin/includes
+ERROR - 2025-06-23 07:13:02 --> 404 Page Not Found: Wp-includes/ID3
+ERROR - 2025-06-23 07:13:02 --> 404 Page Not Found: Uploads/phUploader.php
+ERROR - 2025-06-23 07:13:02 --> 404 Page Not Found: Wp-includes/fonts
+ERROR - 2025-06-23 07:13:02 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-06-23 07:13:02 --> 404 Page Not Found: Wp-content/up
+ERROR - 2025-06-23 07:13:03 --> 404 Page Not Found: Textphp/index
+ERROR - 2025-06-23 07:13:03 --> 404 Page Not Found: Adminphp/index
+ERROR - 2025-06-23 07:13:03 --> 404 Page Not Found: Typhp/index
+ERROR - 2025-06-23 07:13:03 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-06-23 07:13:03 --> 404 Page Not Found: Filephp/index
+ERROR - 2025-06-23 07:13:04 --> 404 Page Not Found: Functionphp/index
+ERROR - 2025-06-23 07:13:04 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-06-23 07:13:04 --> 404 Page Not Found: Well-known/wp-login.php
+ERROR - 2025-06-23 07:13:04 --> 404 Page Not Found: Xleetphp/index
+ERROR - 2025-06-23 07:13:04 --> 404 Page Not Found: Wp-content/languages
+ERROR - 2025-06-23 07:13:05 --> 404 Page Not Found: Dropdownphp/index
+ERROR - 2025-06-23 07:13:05 --> 404 Page Not Found: Radiophp/index
+ERROR - 2025-06-23 07:13:05 --> 404 Page Not Found: Moonphp/index
+ERROR - 2025-06-23 07:13:05 --> 404 Page Not Found: Img/wp-login.php
+ERROR - 2025-06-23 07:13:05 --> 404 Page Not Found: Wp-admin/maint
+ERROR - 2025-06-23 07:13:05 --> 404 Page Not Found: Mahphp/index
+ERROR - 2025-06-23 07:13:06 --> 404 Page Not Found: Images/anjay.php
+ERROR - 2025-06-23 07:13:06 --> 404 Page Not Found: Vendor/phpunit
+ERROR - 2025-06-23 07:13:06 --> 404 Page Not Found: Webadminphp/index
+ERROR - 2025-06-23 07:13:06 --> 404 Page Not Found: Corephp/index
+ERROR - 2025-06-23 07:13:06 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-06-23 07:13:06 --> 404 Page Not Found: Vendor/phpunit
+ERROR - 2025-06-23 07:13:07 --> 404 Page Not Found: Astabphp/index
+ERROR - 2025-06-23 07:13:07 --> 404 Page Not Found: Makeasmtpphp/index
+ERROR - 2025-06-23 07:13:07 --> 404 Page Not Found: Abephp/index
+ERROR - 2025-06-23 07:13:07 --> 404 Page Not Found: Cgi-bin/index.php
+ERROR - 2025-06-23 07:13:07 --> 404 Page Not Found: Packedphp/index
+ERROR - 2025-06-23 07:13:07 --> 404 Page Not Found: Wp-content/themes
+ERROR - 2025-06-23 07:13:08 --> 404 Page Not Found: About/function.php
+ERROR - 2025-06-23 07:13:08 --> 404 Page Not Found: Index/admin.php
+ERROR - 2025-06-23 07:13:08 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-06-23 07:13:08 --> 404 Page Not Found: Wp-includes/fonts
+ERROR - 2025-06-23 07:13:09 --> 404 Page Not Found: Wp-admin/images
+ERROR - 2025-06-23 07:13:09 --> 404 Page Not Found: Simplephp/index
+ERROR - 2025-06-23 07:13:09 --> 404 Page Not Found: Index/function.php
+ERROR - 2025-06-23 07:13:09 --> 404 Page Not Found: Itemphp/index
+ERROR - 2025-06-23 07:13:09 --> 404 Page Not Found: Classwithtostringphp/index
+ERROR - 2025-06-23 07:13:09 --> 404 Page Not Found: Cgi-bin/xmrlpc.php
+ERROR - 2025-06-23 07:13:10 --> 404 Page Not Found: Wp-admin/includes
+ERROR - 2025-06-23 07:13:10 --> 404 Page Not Found: Readmephp/index
+ERROR - 2025-06-23 07:13:11 --> 404 Page Not Found: Wp-content/uploads
+ERROR - 2025-06-23 07:13:11 --> 404 Page Not Found: Wp-admin/images
+ERROR - 2025-06-23 07:13:12 --> 404 Page Not Found: Filemanagerphp/index
+ERROR - 2025-06-23 07:13:12 --> 404 Page Not Found: Shell20211028php/index
+ERROR - 2025-06-23 07:13:13 --> 404 Page Not Found: Well-known/index.php
+ERROR - 2025-06-23 07:13:13 --> 404 Page Not Found: Infophp/index
+ERROR - 2025-06-23 07:13:13 --> 404 Page Not Found: Filephp/index
+ERROR - 2025-06-23 07:13:14 --> 404 Page Not Found: Wp-mailphp/index
+ERROR - 2025-06-23 07:13:14 --> 404 Page Not Found: Defaultsphp/index
+ERROR - 2025-06-23 07:13:15 --> 404 Page Not Found: Aboutphp/index
+ERROR - 2025-06-23 07:13:15 --> 404 Page Not Found: Wp-content/uploads
+ERROR - 2025-06-23 07:13:16 --> 404 Page Not Found: Wp-admin/404.php
+ERROR - 2025-06-23 07:13:16 --> 404 Page Not Found: Dbphp/index
+ERROR - 2025-06-23 07:13:17 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-06-23 07:13:17 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-06-23 07:13:17 --> 404 Page Not Found: Congphp/index
+ERROR - 2025-06-23 07:13:18 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-06-23 07:13:18 --> 404 Page Not Found: Installphp/index
+ERROR - 2025-06-23 07:13:19 --> 404 Page Not Found: Wp-content/themes
+ERROR - 2025-06-23 07:13:19 --> 404 Page Not Found: Wp-content/themes
+ERROR - 2025-06-23 07:13:20 --> 404 Page Not Found: Mahphp/index
+ERROR - 2025-06-23 07:13:20 --> 404 Page Not Found: Alfaphp/index
+ERROR - 2025-06-23 07:13:21 --> 404 Page Not Found: Wp-admin/js
+ERROR - 2025-06-23 07:13:21 --> 404 Page Not Found: Wp-admin/index.php
+ERROR - 2025-06-23 07:13:22 --> 404 Page Not Found: Randkeywordphp/index
+ERROR - 2025-06-23 07:13:22 --> 404 Page Not Found: Wp-content/about.php
+ERROR - 2025-06-23 07:13:22 --> 404 Page Not Found: Buyphp/index
+ERROR - 2025-06-23 07:13:23 --> 404 Page Not Found: Wp-admin/autoload_classmap.php
+ERROR - 2025-06-23 07:13:23 --> 404 Page Not Found: Wp-content/file.php
+ERROR - 2025-06-23 07:13:24 --> 404 Page Not Found: Autoload_classmapphp/index
+ERROR - 2025-06-23 07:13:24 --> 404 Page Not Found: Wp-admin/user
+ERROR - 2025-06-23 07:13:25 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-06-23 07:53:47 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2025-06-23 08:31:12 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-06-23 08:31:14 --> 404 Page Not Found: Wp-includes/ID3
+ERROR - 2025-06-23 08:31:14 --> 404 Page Not Found: Feed/index
+ERROR - 2025-06-23 08:31:15 --> 404 Page Not Found: Xmlrpcphp/index
+ERROR - 2025-06-23 08:31:15 --> 404 Page Not Found: Blog/wp-includes
+ERROR - 2025-06-23 08:31:16 --> 404 Page Not Found: Web/wp-includes
+ERROR - 2025-06-23 08:31:16 --> 404 Page Not Found: Wordpress/wp-includes
+ERROR - 2025-06-23 08:31:17 --> 404 Page Not Found: Wp/wp-includes
+ERROR - 2025-06-23 08:31:17 --> 404 Page Not Found: 2020/wp-includes
+ERROR - 2025-06-23 08:31:18 --> 404 Page Not Found: 2019/wp-includes
+ERROR - 2025-06-23 08:31:18 --> 404 Page Not Found: 2021/wp-includes
+ERROR - 2025-06-23 08:31:19 --> 404 Page Not Found: Shop/wp-includes
+ERROR - 2025-06-23 08:31:19 --> 404 Page Not Found: Wp1/wp-includes
+ERROR - 2025-06-23 08:31:20 --> 404 Page Not Found: Test/wp-includes
+ERROR - 2025-06-23 08:31:20 --> 404 Page Not Found: Site/wp-includes
+ERROR - 2025-06-23 08:31:21 --> 404 Page Not Found: Cms/wp-includes
+ERROR - 2025-06-23 09:10:16 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2025-06-23 09:10:17 --> 404 Page Not Found: Aboutphp/index
+ERROR - 2025-06-23 09:16:54 --> 404 Page Not Found: Sitemapxml/index
+ERROR - 2025-06-23 12:56:09 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2025-06-23 12:56:10 --> 404 Page Not Found: Faviconico/index
+ERROR - 2025-06-23 13:05:52 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2025-06-23 13:07:12 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-06-23 13:07:13 --> 404 Page Not Found: Faviconico/index
+ERROR - 2025-06-23 13:07:14 --> 404 Page Not Found: Adstxt/index
+ERROR - 2025-06-23 13:07:15 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-06-23 13:07:21 --> 404 Page Not Found: Faviconico/index
+ERROR - 2025-06-23 13:07:22 --> 404 Page Not Found: Adstxt/index
+ERROR - 2025-06-23 13:50:07 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2025-06-23 13:51:28 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-06-23 13:52:49 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 108
+ERROR - 2025-06-23 15:27:19 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2025-06-23 15:27:22 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2025-06-23 15:54:46 --> 404 Page Not Found: Sitemapsxml/index
+ERROR - 2025-06-23 16:26:32 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-06-23 16:26:36 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-06-23 16:49:01 --> 404 Page Not Found: Sitemapsxml/index
+ERROR - 2025-06-23 19:45:23 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2025-06-23 19:45:25 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-06-23 20:35:38 --> 404 Page Not Found: Expriencephp/index
+ERROR - 2025-06-23 21:15:08 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2025-06-23 21:15:21 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 108
+ERROR - 2025-06-23 21:15:34 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-06-23 21:15:47 --> 404 Page Not Found: Wwwvtindiacom/index
+ERROR - 2025-06-23 21:37:06 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-06-23 23:03:28 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2025-06-23 23:03:30 --> 404 Page Not Found: Home/www.vtindia.com
+ERROR - 2025-06-23 23:04:12 --> 404 Page Not Found: Otherphp/index
+ERROR - 2025-06-23 23:14:40 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 108

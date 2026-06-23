@@ -1,0 +1,33 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2022-04-02 05:02:49 --> 404 Page Not Found: Assets/dist
+ERROR - 2022-04-02 05:03:02 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-04-02 05:03:02 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-04-02 05:03:03 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-04-02 05:03:03 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-04-02 05:03:03 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-04-02 05:03:30 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-04-02 05:03:38 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-04-02 05:03:38 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-04-02 05:03:38 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-04-02 05:03:38 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-04-02 05:03:38 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-04-02 05:04:45 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-04-02 05:04:45 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-04-02 05:04:45 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-04-02 05:04:45 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-04-02 05:04:45 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-04-02 05:08:16 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-04-02 05:08:16 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-04-02 05:08:16 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-04-02 05:08:16 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-04-02 05:08:16 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-04-02 05:09:24 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-04-02 05:09:24 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-04-02 05:09:24 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-04-02 05:09:24 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-04-02 05:09:24 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-04-02 05:12:03 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-04-02 05:12:03 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-04-02 05:12:43 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-04-02 05:12:43 --> 404 Page Not Found: admin/Assets/style.css

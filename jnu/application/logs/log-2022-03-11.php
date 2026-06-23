@@ -1,0 +1,83 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2022-03-11 05:55:13 --> 404 Page Not Found: Assets/dist
+ERROR - 2022-03-11 07:40:03 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-03-11 07:40:03 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-03-11 07:40:03 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-03-11 07:40:03 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-03-11 07:40:03 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-03-11 07:40:48 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-03-11 07:40:48 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-03-11 07:40:48 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-03-11 07:40:48 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-03-11 07:40:48 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-03-11 07:41:55 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-03-11 07:41:55 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-03-11 07:41:55 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-03-11 07:41:55 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-03-11 07:41:55 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-03-11 07:44:01 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-03-11 07:44:01 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-03-11 07:44:01 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-03-11 07:44:01 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-03-11 07:44:01 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-03-11 07:48:38 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-03-11 07:48:38 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-03-11 07:48:39 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-03-11 07:48:39 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-03-11 07:48:39 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-03-11 07:49:06 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-03-11 07:49:06 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-03-11 07:49:06 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-03-11 07:49:06 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-03-11 07:49:06 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-03-11 07:50:55 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-03-11 07:50:55 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-03-11 07:50:55 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-03-11 07:50:55 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-03-11 07:50:55 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-03-11 07:51:45 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-03-11 07:51:45 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-03-11 07:51:45 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-03-11 07:51:45 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-03-11 07:51:46 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-03-11 07:58:57 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-03-11 07:58:57 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-03-11 07:58:57 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-03-11 07:58:57 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-03-11 07:58:57 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-03-11 07:59:23 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-03-11 07:59:23 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-03-11 07:59:23 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-03-11 07:59:23 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-03-11 07:59:23 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-03-11 08:00:01 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-03-11 08:00:01 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-03-11 08:00:01 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-03-11 08:00:01 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-03-11 08:00:02 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-03-11 08:00:37 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-03-11 08:00:37 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-03-11 08:00:37 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-03-11 08:00:37 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-03-11 08:00:37 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-03-11 08:01:03 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-03-11 08:01:03 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-03-11 08:01:03 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-03-11 08:01:03 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-03-11 08:01:03 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-03-11 08:01:28 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-03-11 08:01:28 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-03-11 08:01:28 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-03-11 08:01:28 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-03-11 08:01:28 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-03-11 08:02:27 --> 404 Page Not Found: admin/Assets/style.css
+ERROR - 2022-03-11 08:02:27 --> 404 Page Not Found: admin/Vendor/jquery
+ERROR - 2022-03-11 08:02:27 --> 404 Page Not Found: admin/Assets/ajax-handler.js
+ERROR - 2022-03-11 08:02:27 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2022-03-11 08:02:27 --> 404 Page Not Found: admin/Assets/ajax-handler2.js
+ERROR - 2022-03-11 19:57:17 --> Could not find the language line "add_new_book"
+ERROR - 2022-03-11 19:57:17 --> Severity: Notice --> Trying to get property 'id' of non-object /home/knwclib/public_html/adminlite/application/views/admin/book/book_edit.php 135
+ERROR - 2022-03-11 19:57:17 --> Severity: Notice --> Trying to get property 'shelf_name' of non-object /home/knwclib/public_html/adminlite/application/views/admin/book/book_edit.php 135
+ERROR - 2022-03-11 21:29:01 --> Severity: Notice --> Undefined index: keyword /home/knwclib/public_html/adminlite/application/views/admin/borrow/borrow.php 45
+ERROR - 2022-03-11 21:29:51 --> Severity: Notice --> Undefined property: CI_DB_mysqli_result::$book_id /home/knwclib/public_html/adminlite/application/controllers/admin/Deduct.php 159

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skin Care Clinic Appointment</title>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      .appointment-container {
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .form-control:focus,
+      .form-select:focus {
+        border-color: #9b8aa1;
+        box-shadow: 0 0 0 0.25rem rgba(155, 138, 161, 0.25);
+      }
+
+      .btn-primary {
+        background-color: #9b8aa1;
+        border-color: #9b8aa1;
+      }
+
+      .btn-primary:hover {
+        background-color: #8a7991;
+        border-color: #8a7991;
+      }
+
+      .appointment-header {
+        background-color: #9b8aa1;
+        color: white;
+        border-radius: 15px 15px 0 0;
+      }
+    </style>
+  </head>
+  <div class="bg-light p-4">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <div class="appointment-container">
+            <div class="appointment-header p-4 mb-4">
+              <h2 class="text-center mb-0">Book Your Skincare Appointment</h2>
+            </div>
+
+            <div class="p-4">
+              <form id="appointmentForm">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="firstName" class="form-label">First Name</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="firstName"
+                      required
+                    />
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="lastName" class="form-label">Last Name</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="lastName"
+                      required
+                    />
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">Email</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="email"
+                      required
+                    />
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="phone" class="form-label">Phone Number</label>
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="phone"
+                      required
+                    />
+                  </div>
+
+                  <div class="col-12">
+                    <label for="service" class="form-label"
+                      >Select Service</label
+                    >
+                    <select class="form-select" id="service" required>
+                      <option value="">Choose a service...</option>
+                      <option value="facial">Facial Treatment</option>
+                      <option value="peeling">Chemical Peeling</option>
+                      <option value="microdermabrasion">
+                        Microdermabrasion
+                      </option>
+                      <option value="consultation">Skin Consultation</option>
+                    </select>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="date" class="form-label">Preferred Date</label>
+                    <input
+                      type="date"
+                      class="form-control"
+                      id="date"
+                      required
+                    />
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="time" class="form-label">Preferred Time</label>
+                    <select class="form-select" id="time" required>
+                      <option value="">Choose a time...</option>
+                      <option value="09:00">9:00 AM</option>
+                      <option value="10:00">10:00 AM</option>
+                      <option value="11:00">11:00 AM</option>
+                      <option value="14:00">2:00 PM</option>
+                      <option value="15:00">3:00 PM</option>
+                      <option value="16:00">4:00 PM</option>
+                    </select>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="notes" class="form-label">Special Notes</label>
+                    <textarea
+                      class="form-control"
+                      id="notes"
+                      rows="3"
+                    ></textarea>
+                  </div>
+
+                  <div class="col-12 text-center mt-4">
+                    <button type="submit" class="btn btn-primary px-5 py-2">
+                      Book Appointment
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script>
+      document
+        .getElementById("appointmentForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          // Get form values
+          const formData = {
+            firstName: document.getElementById("firstName").value,
+            lastName: document.getElementById("lastName").value,
+            email: document.getElementById("email").value,
+            phone: document.getElementById("phone").value,
+            service: document.getElementById("service").value,
+            date: document.getElementById("date").value,
+            time: document.getElementById("time").value,
+            notes: document.getElementById("notes").value,
+          };
+
+          // Here you would typically send this data to your backend
+          console.log("Appointment Details:", formData);
+
+          // Show success message
+          alert(
+            "Appointment request submitted successfully! We will contact you shortly to confirm your booking."
+          );
+
+          // Reset form
+          this.reset();
+        });
+
+      // Set minimum date to today
+      const dateInput = document.getElementById("date");
+      const today = new Date().toISOString().split("T")[0];
+      dateInput.min = today;
+    </script>
+  </div>
+</html>

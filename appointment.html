@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nikki Skin Care</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <style>
+      /*---------------------------------------nav bar---------------------------------------------------*/
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      .header {
+        background-color: #fcf3ee;
+        padding: 15px 40px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+      }
+
+      .nav-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo-container {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .logo {
+        width: 50px;
+        height: auto;
+      }
+
+      .brand-text {
+        color: #333;
+        font-size: 1.2rem;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 30px;
+        list-style: none;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: #666;
+        font-weight: 500;
+        transition: color 0.3s ease;
+      }
+
+      .nav-links a:hover {
+        color: #333;
+      }
+
+      .contact-number {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        color: #333;
+        font-weight: bold;
+      }
+
+      .phone-icon {
+        width: 20px;
+        height: 20px;
+      }
+
+      .mobile-menu-btn {
+        display: none;
+        background: none;
+        border: none;
+        font-size: 1.5rem;
+        cursor: pointer;
+      }
+
+      @media (max-width: 768px) {
+        .header {
+          padding: 15px 20px;
+        }
+
+        .mobile-menu-btn {
+          display: block;
+        }
+
+        .nav-links {
+          display: none;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          width: 100%;
+          background-color: #fff;
+          flex-direction: column;
+          padding: 20px;
+          box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-links.active {
+          display: flex;
+        }
+
+        .nav-links a {
+          padding: 10px 0;
+          display: block;
+        }
+
+        .contact-number {
+          display: none;
+        }
+
+        .brand-text {
+          font-size: 1rem;
+        }
+
+        .logo {
+          width: 40px;
+        }
+      }
+      /*------------------------------------------------------banner----------------------------------------------------------------*/
+      .bt_bb_section_bottom_section_coverage_image img {
+        width: 1513px;
+        margin-top: -88px;
+      }
+      .us h1 {
+        text-align: center;
+        font-size: 80px;
+        color: #6b605a;
+      }
+      @media (max-width: 768.98px) {
+        .bt_bb_section_bottom_section_coverage_image img {
+          /* width: 500px; */
+          /* margin-top: 302px; */
+          display: none;
+        }
+        .us h1 {
+          font-size: 61px;
+        }
+      }
+      /* .banner-container {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+            background-color: #f5f5f5;
+        }
+
+        .banner-image {
+            width: 100%;
+            height: 100%;
+            background-image: url('bannner.webp');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .banner-content {
+            position: absolute;
+            top: 50%;
+            left: 10%;
+            transform: translateY(-50%);
+            color: white;
+            z-index: 2;
+            max-width: 600px;
+        }
+
+        .banner-title {
+            font-size: 4rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .banner-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .explore-button {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: #00c853;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            transition: background-color 0.3s ease;
+        }
+
+        .explore-button:hover {
+            background-color: #00a844;
+        }
+
+        .curve-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 150px;
+            background-color: white;
+            clip-path: ellipse(75% 100% at center bottom);
+        }
+
+        @media screen and (max-width: 768px) {
+            .banner-content {
+                left: 5%;
+                right: 5%;
+                text-align: center;
+            }
+
+            .banner-title {
+                font-size: 2.5rem;
+            }
+
+            .banner-subtitle {
+                font-size: 1rem;
+            }
+
+            .curve-overlay {
+                height: 100px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .banner-title {
+                font-size: 2rem;
+            }
+        } */
+
+      /* * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
+
+        .hero {
+            position: relative;
+            min-height: 600px;
+            ---- background: linear-gradient(135deg, #1a237e 0%, #283593 100%); ----
+            background-image: url(ab.jpg);
+            overflow: hidden;
+            padding: 2rem;
+            ------------------ border-radius: 0 0 0 30%; --------------
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="white" stroke-width="0.5" opacity="0.1"/></svg>') repeat;
+            opacity: 0.1;
+        }
+
+        .hero-content {
+            position: relative;
+            max-width: 1200px;
+            margin: 0 auto;
+            color: white;
+            z-index: 1;
+        }
+
+        .icons-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            opacity: 0.1;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            margin: 2rem 0;
+            padding-top: 150px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #00C853;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 500;
+            margin-top: 2rem;
+            transition: background 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background: #00B548;
+        }
+
+        .client-section {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: #333;
+        }
+
+        .testimonials-button {
+            background: #00C853;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .testimonials-button img {
+            width: 20px;
+            height: 20px;
+        }
+
+        .float {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+        }
+
+        .float-1 {
+            width: 20px;
+            height: 20px;
+            left: 10%;
+            top: 20%;
+            background: #00C853;
+            animation: float 6s infinite;
+        }
+
+        .float-2 {
+            width: 15px;
+            height: 15px;
+            right: 15%;
+            top: 30%;
+            background: #FDD835;
+            animation: float 8s infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                border-radius: 0 0 0 15%;
+                min-height: 400px;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+                padding-top: 100px;
+            }
+
+            .section-header {
+                flex-direction: column;
+                gap: 1rem;
+                text-align: center;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+                padding-top: 80px;
+            }
+
+            .cta-button {
+                width: 100%;
+                text-align: center;
+            }
+        }
+ */
+
+      /*-----------------------body container---------------------------------*/
+      .container {
+        max-width: 1200px;
+        margin: 2rem auto;
+        padding: 20px;
+      }
+
+      .appointment-card {
+        background: #fff;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        display: flex;
+        flex-direction: row;
+      }
+
+      .image-section {
+        flex: 1;
+        min-height: 400px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .image-section img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .form-section {
+        flex: 1;
+        padding: 2rem;
+        background: #faf6f6;
+      }
+
+      .form-section h2 {
+        color: #722f37;
+        margin-bottom: 1.5rem;
+        font-size: 1.8rem;
+      }
+
+      .form-group {
+        margin-bottom: 1.5rem;
+      }
+
+      .form-group label {
+        display: block;
+        margin-bottom: 0.5rem;
+        color: #555;
+      }
+
+      .form-group input,
+      .form-group select {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        font-size: 1rem;
+      }
+
+      .btn-submit {
+        background: #722f37;
+        color: white;
+        padding: 12px 24px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        width: 100%;
+        font-size: 1rem;
+        transition: background 0.3s ease;
+      }
+
+      .btn-submit:hover {
+        background: #c49292;
+      }
+      .page-title {
+        color: #722f37;
+        font-size: 45px;
+        /* text-align: center; */
+        margin-bottom: 40px;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 768px) {
+        .appointment-card {
+          flex-direction: column;
+        }
+
+        .image-section {
+          min-height: 200px;
+        }
+
+        .form-section {
+          padding: 1.5rem;
+        }
+
+        .form-section h2 {
+          font-size: 1.5rem;
+        }
+        .page-title {
+          font-size: 2em;
+        }
+      }
+
+      /*------------------------------------------------------footer--------------------------------------------------------------------------------*/
+      /* body {
+            background: linear-gradient(45deg, #4a2828, #3a1f1f);
+            color: white;
+        } */
+
+      .coontainer {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 30px 20px;
+      }
+
+      /* Header Styles */
+      headerr {
+        padding: 20px 0;
+      }
+
+      .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .logo img {
+        width: 50px;
+        height: 50px;
+      }
+
+      .logo-text {
+        color: #ff6b6b;
+      }
+
+      .hero-text {
+        max-width: 600px;
+        line-height: 1.6;
+      }
+
+      .schedule-btn {
+        background-color: #ff7f63;
+        color: white;
+        padding: 12px 24px;
+        /* border-radius: 8px; */
+        border-radius: 0px 20px;
+        text-decoration: none;
+        transition: background-color 0.3s;
+      }
+
+      .schedule-btn:hover {
+        background-color: #ff6b4d;
+      }
+
+      /* Footer Sections */
+      .footer-content {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 40px;
+        padding: 60px 0;
+      }
+
+      .footer-section h3 {
+        font-size: 20px;
+        margin-bottom: 20px;
+      }
+
+      .footer-section ul {
+        list-style: none;
+      }
+
+      .footer-section ul li {
+        margin-bottom: 12px;
+      }
+
+      .footer-section ul li a {
+        color: white;
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+
+      .footer-section ul li a:hover {
+        color: #ff7f63;
+      }
+
+      .social-links a {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 12px;
+        color: white;
+        text-decoration: none;
+      }
+
+      .contact-info {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding: 20px 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .footer-bottom a {
+        color: white;
+        text-decoration: none;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 768px) {
+        .header-content {
+          flex-direction: column;
+          text-align: center;
+          gap: 20px;
+        }
+
+        .footer-content {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .footer-content {
+          grid-template-columns: 1fr;
+        }
+
+        .footer-bottom {
+          flex-direction: column;
+          gap: 10px;
+          text-align: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav-container">
+        <div class="logo-container">
+          <img
+            src="logo-nikis-skin-care-clinic-11.png"
+            alt="N5C Skin Care Logo"
+            class="logo"
+          />
+          <span class="brand-text">| skin care</span>
+        </div>
+
+        <button class="mobile-menu-btn">☰</button>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">AboutUs</a></li>
+          <li><a href="service.html">Services</a></li>
+          <li><a href="appointment.html">Appointment</a></li>
+          <li><a href="contact.html">ContactUs</a></li>
+        </ul>
+
+        <div class="contact-number">
+          <!-- <img src="phone-icon.png" alt="Phone" class="phone-icon"> -->
+          <i class="fa-solid fa-phone"></i>
+          <span>+91 074400 11800</span>
+        </div>
+      </nav>
+    </header>
+
+    <script>
+      const mobileMenuBtn = document.querySelector(".mobile-menu-btn");
+      const navLinks = document.querySelector(".nav-links");
+
+      mobileMenuBtn.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+      });
+    </script>
+    <!----------------------------------------------------banner------------------------------------------------>
+    <!-- <div class="banner-container">
+
+    <div class="banner-image">
+        <div class="banner-content">
+            <h1 class="banner-title"></h1>
+            <p class="banner-subtitle"></p>
+        </div>
+    </div>
+    <div class="curve-overlay"></div>
+</div> -->
+
+    <!-- <section class="client-section">
+    <div class="section-header">
+        <h2>Great client stories</h2>
+        <a href="#" class="testimonials-button">
+            <span>All Testimonials</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+        </a>
+    </div>
+</section> -->
+
+    <!-- <script>
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          document.querySelector(this.getAttribute("href")).scrollIntoView({
+            behavior: "smooth",
+          });
+        });
+      });
+
+      window.addEventListener("scroll", () => {
+        const scrolled = window.pageYOffset;
+        document.querySelectorAll(".float").forEach((element) => {
+          element.style.transform = `translateY(${scrolled * 0.5}px)`;
+        });
+      });
+    </script> -->
+
+    <div class="bt_bb_wrapper">
+      <section
+        id="bt_bb_section61307b36b8d26"
+        data-parallax="0.85"
+        data-parallax-offset="0"
+        data-background_image_src="app.jpg"
+        class="bt_bb_section bt_bb_top_spacing_large bt_bb_bottom_spacing_100 bt_bb_color_scheme_1 bt_bb_layout_boxed_1200 bt_bb_vertical_align_top bt_bb_parallax btLazyLoadBackground bt_bb_background_image bt_bb_background_overlay_custom_css_background: linear-gradient(to top, rgba(0,0,0,.3) 0%, transparent 60%), linear-gradient(to top, rgba(0,0,0,.3) 20%, transparent 75%), linear-gradient(to bottom, rgba(255,255,255,.98) 10%, transparent 40%); bt_bb_section_with_bottom_coverage_image btLazyLoaded"
+        style="
+          background-image: url('app.jpg');
+          background-color: rgb(255, 255, 255);
+          background-position: 50% 0px;
+          height: 700px;
+        "
+      >
+        <span
+          class="bt_bb_overlay"
+          style="
+            background: linear-gradient(
+                to top,
+                rgba(0, 0, 0, 0.3) 0%,
+                transparent 60%
+              ),
+              linear-gradient(to top, rgba(0, 0, 0, 0.3) 20%, transparent 75%),
+              linear-gradient(
+                to bottom,
+                rgba(255, 255, 255, 0.98) 10%,
+                transparent 40%
+              );
+          "
+        ></span>
+        <div class="bt_bb_port">
+          <div class="bt_bb_cell">
+            <div class="bt_bb_cell_inner">
+              <div class="bt_bb_row_wrapper">
+                <div
+                  class="bt_bb_row bt_bb_animation_fade_in bt_bb_animation_zoom_out animate animated"
+                  data-structure="12"
+                >
+                  <div
+                    class="bt_bb_column col-xl-12 col-xs-12 col-sm-12 col-md-12 col-lg-12 bt_bb_vertical_align_bottom bt_bb_padding_40 bt_bb_align_center"
+                    style="position: relative"
+                    data-width="12"
+                    data-bt-override-class='{"bt_bb_align_":{"current_class":"bt_bb_align_center","xl":"center","md":"center","sm":"center","xs":"center"}}'
+                  >
+                    <div class="bt_bb_column_content">
+                      <div class="bt_bb_column_content_inner">
+                        <div
+                          class="bt_bb_floating_image bt_bb_floating_image_horizontal_position_right bt_bb_floating_image_vertical_position_middle bt_bb_floating_image_animation_delay_default bt_bb_floating_image_animation_duration_default bt_bb_floating_image_animation_style_ease_out"
+                          style="
+                            max-width: 75px;
+                            filter: blur(10px);
+                            margin-top: 2em;
+                            margin-right: -3em;
+                          "
+                          data-speed="1.2"
+                        >
+                          <div
+                            class="bt_bb_floating_image_image"
+                            data-speed="1.2"
+                            style="transform: translateY(33.282px)"
+                          >
+                            <div class="bt_bb_image">
+                              <span
+                                ><img
+                                  src="../wp-content/uploads/sites/5/2021/06/img-floater-3.png"
+                                  data-full_image_src="https://ad-astra.bold-themes.com/anguis/wp-content/uploads/sites/5/2021/06/img-floater-3.png"
+                                  alt="https://ad-astra.bold-themes.com/anguis/wp-content/uploads/sites/5/2021/06/img-floater-3.png"
+                              /></span>
+                            </div>
+                          </div>
+                        </div>
+                        <div
+                          class="bt_bb_floating_image bt_bb_floating_image_horizontal_position_right bt_bb_floating_image_vertical_position_top bt_bb_floating_image_animation_delay_default bt_bb_floating_image_animation_duration_default bt_bb_floating_image_animation_style_ease_out"
+                          style="
+                            max-width: 88px;
+                            filter: blur(15px);
+                            margin-top: 11em;
+                            margin-right: 9em;
+                          "
+                          data-speed="0.6"
+                        >
+                          <div
+                            class="bt_bb_floating_image_image"
+                            data-speed="0.6"
+                            style="transform: translateY(12.312px)"
+                          >
+                            <div class="bt_bb_image">
+                              <!-- <span
+                                ><img
+                                  src="../wp-content/uploads/sites/5/2021/06/img-floater-2.png"
+                                  data-full_image_src="https://ad-astra.bold-themes.com/anguis/wp-content/uploads/sites/5/2021/06/img-floater-2.png"
+                                  alt="https://ad-astra.bold-themes.com/anguis/wp-content/uploads/sites/5/2021/06/img-floater-2.png"
+                              /></span> -->
+                            </div>
+                          </div>
+                        </div>
+                        <!-- <div
+                          class="bt_bb_separator bt_bb_bottom_spacing_150 bt_bb_border_style_none"
+                        ></div>
+                        <div
+                          class="bt_bb_separator bt_bb_bottom_spacing_50 bt_bb_border_style_none"
+                        ></div> -->
+                        <div class="bt_bb_row_inner" data-structure="2-8-2">
+                          <!-- <div
+                            class="bt_bb_column_inner col-xl-2 col-xs-12 col-sm-12 col-md-12 col-lg-2 bt_bb_align_left bt_bb_vertical_align_top"
+                            data-width="2"
+                            data-bt-override-class="{}"
+                          >
+                            <div class="bt_bb_column_inner_content"></div>
+                          </div> -->
+                          <div
+                            class="bt_bb_column_inner col-xl-8 col-xs-12 col-sm-12 col-md-12 col-lg-8 bt_bb_vertical_align_top bt_bb_padding_normal bt_bb_align_center"
+                            data-width="8"
+                            data-bt-override-class='{"bt_bb_align_":{"current_class":"bt_bb_align_center","xl":"center"}}'
+                          >
+                            <div class="bt_bb_column_inner_content">
+                              <header
+                                class="bt_bb_headline bt_bb_font_weight_800 bt_bb_dash_bottom bt_bb_dash_type_line bt_bb_dash_color_accent bt_bb_subheadline bt_bb_size_huge bt_bb_align_inherit"
+                                data-bt-override-class='{"bt_bb_size_":{"current_class":"bt_bb_size_huge","xl":"huge","md":"extralarge","sm":"extralarge","xs":"extralarge"},"bt_bb_align_":{"current_class":"bt_bb_align_inherit","xl":"inherit"}}'
+                              >
+                                <h1
+                                  class="bt_bb_headline_tag bt_bb_line_height_1"
+                                >
+                                  <!-- <span class="bt_bb_headline_content"
+                                    ><span>About us</span></span -->
+                                  <!-- > -->
+                                </h1>
+                                <div class="bt_bb_headline_subheadline"></div>
+                              </header>
+                            </div>
+                          </div>
+                          <!-- <div
+                            class="bt_bb_column_inner col-xl-2 col-xs-12 col-sm-12 col-md-12 col-lg-2 bt_bb_align_left bt_bb_vertical_align_top"
+                            data-width="2"
+                            data-bt-override-class="{}"
+                          >
+                            <div class="bt_bb_column_inner_content"></div>
+                          </div> -->
+                        </div>
+                        <!-- <div
+                          class="bt_bb_separator bt_bb_bottom_spacing_80 bt_bb_border_style_none bt_bb_hidden_xs bt_bb_hidden_ms"
+                        ></div> -->
+                        <!-- <div
+                          class="bt_bb_separator bt_bb_bottom_spacing_80 bt_bb_border_style_none bt_bb_hidden_xs bt_bb_hidden_ms bt_bb_hidden_sm"
+                        ></div> -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="us">
+          <h1>Appointment</h1>
+        </div>
+
+        <div class="bt_bb_section_bottom_section_coverage_image">
+          <img
+            src="images/bgn-cover-bottom-3.png"
+            alt="bt_bb_section_bottom_section_coverage_image"
+          />
+        </div>
+      </section>
+
+      <!-- <section
+        id="bt_bb_section61307b36c3b0a"
+        class="bt_bb_section bt_bb_negative_margin_50 bt_bb_layout_boxed_1600 bt_bb_vertical_align_top bt_bb_animation_fade_in bt_bb_animation_zoom_out animate animated"
+      >
+        <span class="bt_bb_overlay"></span>
+        <div class="bt_bb_port">
+          <div class="bt_bb_cell">
+            <div class="bt_bb_cell_inner">
+              <div class="bt_bb_row_wrapper">
+                <div class="bt_bb_row" data-structure="12">
+                  <div
+                    class="bt_bb_column col-xl-12 col-xs-12 col-sm-12 col-md-12 col-lg-12 bt_bb_vertical_align_top bt_bb_padding_20 bt_bb_align_left"
+                    data-width="12"
+                    data-bt-override-class='{"bt_bb_align_":{"current_class":"bt_bb_align_left","xl":"left"}}'
+                  >
+                    <div class="bt_bb_column_content">
+                      <div class="bt_bb_column_content_inner">
+                        <div
+                          class="bt_bb_separator bt_bb_bottom_spacing_40 bt_bb_border_style_none bt_bb_hidden_sm bt_bb_hidden_md bt_bb_hidden_lg"
+                        ></div>
+                        <div
+                          class="bt_bb_image bt_bb_shape_square bt_bb_align_inherit bt_bb_hover_style_simple bt_bb_content_display_always bt_bb_content_align_middle bt_bb_remove_padding_yes bt_bb_fill_background_color_full"
+                        >
+                         
+                        </div>
+                        <div
+                          class="bt_bb_separator bt_bb_bottom_spacing_40 bt_bb_border_style_none bt_bb_hidden_sm bt_bb_hidden_md bt_bb_hidden_lg"
+                        ></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section> -->
+      <!-- <section
+        id="bt_bb_section61307b36c3d9b"
+        class="bt_bb_section bt_bb_bottom_spacing_60 bt_bb_negative_margin_60 bt_bb_layout_boxed_1200 bt_bb_vertical_align_top bt_bb_animation_fade_in bt_bb_animation_move_up animate animated"
+      >
+       
+                  </div>
+                </div>
+              </div>
+             
+  
+              </div>
+            </div>
+          </div>
+        </div>
+      </section> -->
+    </div>
+    <!----------------------------------------------body container---------------------------------------------------------------------->
+    <div class="con" style="background-color: #f4f4f4; margin-top: -35px">
+      <div class="container">
+        <!-- <h1 class="page-title">Appointment</h1> -->
+        <div class="appointment-card">
+          <div class="image-section">
+            <img src="r.jpg" alt="Skincare treatment" />
+          </div>
+          <div class="form-section">
+            <h2>Book Appointment</h2>
+            <form id="appointmentForm">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" required />
+              </div>
+              <div class="form-group">
+                <label for="date">Preferred Date</label>
+                <input type="date" id="date" required />
+              </div>
+              <div class="form-group">
+                <label for="time">Preferred Time</label>
+                <input type="time" id="time" required />
+              </div>
+              <div class="form-group">
+                <label for="service">Service Type</label>
+                <select id="service" required>
+                  <option value="">Select a service</option>
+                  <option value="facial">Facial Treatment</option>
+                  <option value="massage">Face Massage</option>
+                  <option value="consultation">Skin Consultation</option>
+                  <option value="treatment">Special Treatment</option>
+                </select>
+              </div>
+              <button type="submit" class="btn-submit">Book Appointment</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-------------------------------------------------------footer------------------------------------------------------------------------------------------>
+    <div
+      class="footer-section"
+      style="background: linear-gradient(45deg, #4a2828, #3a1f1f); color: white"
+    >
+      <headerr>
+        <div class="coontainer">
+          <div class="header-content">
+            <div class="logo">
+              <img
+                src="logo-nikis-skin-care-clinic-11.png"
+                alt="Skin Care Logo"
+              />
+              <span class="logo-text"> skincare</span>
+            </div>
+            <div class="hero-text">
+              <p>
+                We like to think that we are an extraordinary practice that is
+                all about you - your potential, your comfort, your health, and
+                your individuality. You are important to us and we strive to
+                help you in every and any way that we can.
+              </p>
+            </div>
+            <a href="appointment.html" class="schedule-btn">
+              <i class="fa-solid fa-phone"></i> Schedule appointment</a
+            >
+          </div>
+        </div>
+      </headerr>
+
+      <footer>
+        <div class="coontainer">
+          <div class="footer-content">
+            <div class="footer-section">
+              <h3>Pages</h3>
+              <ul>
+                <li>
+                  <a href="index.html">
+                    <i class="fa-solid fa-house"></i> Home</a
+                  >
+                </li>
+                <li>
+                  <a href="about.html">
+                    <i class="fa-solid fa-address-card"></i> About us</a
+                  >
+                </li>
+                <li>
+                  <a href="service.html">
+                    <i class="fa-solid fa-comment"></i> Feedback</a
+                  >
+                </li>
+                <li>
+                  <a href="contact.html">
+                    <i class="fa-sharp fa-solid fa-address-card"></i> Contact</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="footer-section">
+              <h3>Services</h3>
+              <ul>
+                <li><a href="#">Custom facials</a></li>
+                <li><a href="#">Anti-aging treatments</a></li>
+                <li><a href="#">Acne solutions</a></li>
+                <li><a href="#">Hydration therapy</a></li>
+                <li><a href="#">Skin resurfacing</a></li>
+                <li><a href="#">Specialty treatments</a></li>
+              </ul>
+            </div>
+            <div class="footer-section">
+              <h3>Social</h3>
+              <div class="social-links">
+                <a href="#"
+                  ><i class="fa-brands fa-instagram"></i
+                  ><span>Instagram</span></a
+                >
+                <a href="#"
+                  ><i class="fa-brands fa-facebook"></i><span>Facebook</span></a
+                >
+                <a href="#"
+                  ><i class="fa-brands fa-twitter"></i><span>Twitter</span></a
+                >
+              </div>
+            </div>
+            <div class="footer-section">
+              <h3>Contact us</h3>
+              <div class="contact-info">
+                <!-- <a href="tel:+919876543210">+91 9876543210</a> -->
+                <a> <i class="fa-solid fa-phone"></i> +91 074400 11800</a>
+                <!-- <a href="mailto:info@example.com">info@example.com</a> -->
+                <a>
+                  <i class="fa-sharp fa-regular fa-envelope"></i>
+                  info@example.com</a
+                >
+                <p>
+                  <i class="fa-solid fa-location-dot"></i> Pahala and acharya
+                  vihar, BBSR
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <p>Copyright ©2025 Niki Skin Care. All Rights Reserved</p>
+            <div>
+              <a href="#">Terms & Conditions</a>
+              <span style="margin: 0 10px">|</span>
+              <a href="#">Privacy Policy</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

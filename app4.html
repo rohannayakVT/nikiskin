@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skincare Clinic Appointment</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Arial", sans-serif;
+      }
+
+      body {
+        background-color: #f5f5f5;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 20px;
+      }
+
+      .appointment-container {
+        background-color: white;
+        border-radius: 15px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        width: 100%;
+        max-width: 600px;
+        padding: 30px;
+      }
+
+      .heaader {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .heaader h1 {
+        color: #333;
+        font-size: 28px;
+        margin-bottom: 10px;
+      }
+
+      .heaader p {
+        color: #666;
+        font-size: 16px;
+      }
+
+      .form-group {
+        margin-bottom: 20px;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 8px;
+        color: #333;
+        font-weight: bold;
+      }
+
+      input,
+      select,
+      textarea {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        font-size: 16px;
+        transition: border-color 0.3s;
+      }
+
+      input:focus,
+      select:focus,
+      textarea:focus {
+        outline: none;
+        border-color: #9c88ff;
+      }
+
+      textarea {
+        height: 100px;
+        resize: vertical;
+      }
+
+      button {
+        background-color: #9c88ff;
+        color: white;
+        padding: 14px 28px;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        width: 100%;
+        transition: background-color 0.3s;
+      }
+
+      button:hover {
+        background-color: #8066ff;
+      }
+
+      .success-message {
+        display: none;
+        text-align: center;
+        color: #4caf50;
+        margin-top: 20px;
+      }
+
+      /* Responsive Design */
+      @media screen and (max-width: 480px) {
+        .appointment-container {
+          padding: 20px;
+        }
+
+        .heaader h1 {
+          font-size: 24px;
+        }
+
+        .heaader p {
+          font-size: 14px;
+        }
+
+        input,
+        select,
+        textarea {
+          padding: 10px;
+          font-size: 14px;
+        }
+
+        button {
+          padding: 12px 24px;
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="appointment-container">
+      <div class="heaader">
+        <h1>Book Your Skincare Appointment</h1>
+        <p>Schedule your consultation with our expert dermatologists</p>
+      </div>
+      <form id="appointmentForm">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" required />
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" required />
+        </div>
+        <div class="form-group">
+          <label for="date">Preferred Date</label>
+          <input type="date" id="date" required />
+        </div>
+        <div class="form-group">
+          <label for="time">Preferred Time</label>
+          <select id="time" required>
+            <option value="">Select a time</option>
+            <option value="09:00">09:00 AM</option>
+            <option value="10:00">10:00 AM</option>
+            <option value="11:00">11:00 AM</option>
+            <option value="14:00">02:00 PM</option>
+            <option value="15:00">03:00 PM</option>
+            <option value="16:00">04:00 PM</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="service">Treatment Type</label>
+          <select id="service" required>
+            <option value="">Select a treatment</option>
+            <option value="facial">Facial Treatment</option>
+            <option value="acne">Acne Treatment</option>
+            <option value="chemical-peel">Chemical Peel</option>
+            <option value="consultation">Skin Consultation</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="notes">Additional Notes</label>
+          <textarea
+            id="notes"
+            placeholder="Tell us about your skin concerns or any special requirements"
+          ></textarea>
+        </div>
+        <button type="submit">Book Appointment</button>
+      </form>
+      <div class="success-message" id="successMessage">
+        Your appointment has been successfully booked! We'll contact you shortly
+        to confirm.
+      </div>
+    </div>
+
+    <script>
+      document
+        .getElementById("appointmentForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          // Basic form validation
+          const name = document.getElementById("name").value;
+          const email = document.getElementById("email").value;
+          const phone = document.getElementById("phone").value;
+          const date = document.getElementById("date").value;
+          const time = document.getElementById("time").value;
+          const service = document.getElementById("service").value;
+
+          if (!name || !email || !phone || !date || !time || !service) {
+            alert("Please fill in all required fields");
+            return;
+          }
+
+          // Email validation
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailRegex.test(email)) {
+            alert("Please enter a valid email address");
+            return;
+          }
+
+          // Phone validation (basic)
+          const phoneRegex = /^\d{10}$/;
+          if (!phoneRegex.test(phone.replace(/[^0-9]/g, ""))) {
+            alert("Please enter a valid 10-digit phone number");
+            return;
+          }
+
+          // Date validation (must be future date)
+          const selectedDate = new Date(date);
+          const today = new Date();
+          if (selectedDate < today) {
+            alert("Please select a future date");
+            return;
+          }
+
+          // If all validations pass, show success message
+          document.getElementById("appointmentForm").style.display = "none";
+          document.getElementById("successMessage").style.display = "block";
+
+          // Here you would typically send the form data to your backend
+          console.log("Form submitted:", {
+            name,
+            email,
+            phone,
+            date,
+            time,
+            service,
+            notes: document.getElementById("notes").value,
+          });
+        });
+
+      // Set minimum date to today
+      const dateInput = document.getElementById("date");
+      const today = new Date().toISOString().split("T")[0];
+      dateInput.setAttribute("min", today);
+    </script>
+  </body>
+</html>

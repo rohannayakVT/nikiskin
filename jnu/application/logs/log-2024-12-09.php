@@ -1,0 +1,30 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2024-12-09 00:16:09 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2024-12-09 01:11:57 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2024-12-09 01:36:59 --> 404 Page Not Found: Wp-loginphp/index
+ERROR - 2024-12-09 01:57:58 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2024-12-09 02:43:53 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2024-12-09 02:46:57 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2024-12-09 02:56:55 --> 404 Page Not Found: Well-known/traffic-advice
+ERROR - 2024-12-09 02:57:01 --> 404 Page Not Found: Cdn-cgi/scripts
+ERROR - 2024-12-09 02:57:02 --> 404 Page Not Found: Assets/img
+ERROR - 2024-12-09 02:57:06 --> 404 Page Not Found: Assets/img
+ERROR - 2024-12-09 02:57:06 --> 404 Page Not Found: Assets/img
+ERROR - 2024-12-09 02:57:06 --> 404 Page Not Found: Assets/img
+ERROR - 2024-12-09 02:57:06 --> 404 Page Not Found: Assets/img
+ERROR - 2024-12-09 02:57:36 --> 404 Page Not Found: Assets/img
+ERROR - 2024-12-09 02:57:36 --> 404 Page Not Found: Assets/img
+ERROR - 2024-12-09 02:57:36 --> 404 Page Not Found: Assets/img
+ERROR - 2024-12-09 02:57:36 --> 404 Page Not Found: Assets/img
+ERROR - 2024-12-09 02:57:37 --> 404 Page Not Found: Assets/img
+ERROR - 2024-12-09 02:57:37 --> 404 Page Not Found: Cdn-cgi/scripts
+ERROR - 2024-12-09 03:29:38 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2024-12-09 04:15:36 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2024-12-09 04:20:14 --> 404 Page Not Found: Cdn-cgi/scripts
+ERROR - 2024-12-09 04:20:15 --> 404 Page Not Found: Assets/img
+ERROR - 2024-12-09 04:20:16 --> 404 Page Not Found: Assets/img
+ERROR - 2024-12-09 04:20:16 --> 404 Page Not Found: Assets/img
+ERROR - 2024-12-09 04:20:17 --> 404 Page Not Found: Assets/img
+ERROR - 2024-12-09 04:20:17 --> 404 Page Not Found: Assets/img
+ERROR - 2024-12-09 04:20:21 --> 404 Page Not Found: Faviconico/index

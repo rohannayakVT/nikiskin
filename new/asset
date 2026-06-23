@@ -1,0 +1,14 @@
+table th , table td{
+    text-align:justify;
+}
+
+table tr:nth-child(even){
+    background-color: #c6e2f5;
+}
+
+.pagination li:hover{
+    cursor: pointer;
+}
+table tbody tr {
+			display: none;
+}

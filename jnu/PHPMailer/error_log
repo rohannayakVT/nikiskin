@@ -1,0 +1,5 @@
+[31-Jan-2026 09:51:06 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/victor/public_html/jnu/PHPMailer/get_oauth_token.php on line 78
+[31-Jan-2026 09:51:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/victor/public_html/jnu/PHPMailer/get_oauth_token.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/victor/public_html/jnu/PHPMailer/get_oauth_token.php on line 78

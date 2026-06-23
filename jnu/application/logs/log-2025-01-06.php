@@ -1,0 +1,181 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2025-01-06 01:13:33 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2025-01-06 01:13:34 --> 404 Page Not Found: Expriencephp/index
+ERROR - 2025-01-06 04:00:16 --> 404 Page Not Found: Home/www.vtindia.com
+ERROR - 2025-01-06 04:31:25 --> 404 Page Not Found: Auditphp/index
+ERROR - 2025-01-06 05:56:09 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2025-01-06 05:56:10 --> 404 Page Not Found: Involvementphp/index
+ERROR - 2025-01-06 06:18:12 --> 404 Page Not Found: Git/config
+ERROR - 2025-01-06 07:31:49 --> 404 Page Not Found: Janasadhanaorginzip/index
+ERROR - 2025-01-06 07:53:31 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-01-06 07:53:45 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:53:45 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:53:45 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:53:45 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:53:45 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:53:45 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:53:45 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:53:45 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:53:45 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:53:45 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:53:45 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:04 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:04 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:04 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:04 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:04 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:04 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:04 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:04 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:04 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:04 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:04 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:22 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:22 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:22 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:22 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:22 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:22 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:22 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:22 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:22 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:22 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:22 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:39 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:39 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:39 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:39 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:39 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:39 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:39 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:39 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:39 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:39 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:39 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:56 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:56 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:56 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:56 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:56 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:56 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:56 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:56 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:56 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:56 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:54:56 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:13 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:13 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:13 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:13 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:13 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:13 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:13 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:13 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:13 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:13 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:13 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:30 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:30 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:30 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:30 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:30 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:30 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:30 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:30 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:30 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:30 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:30 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:44 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:44 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:44 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:44 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:44 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:44 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:44 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:44 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:44 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:44 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:44 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:57 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:57 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:57 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:57 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:57 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:57 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:57 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:57 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:57 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:57 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:55:57 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:11 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:11 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:11 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:11 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:11 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:11 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:11 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:11 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:11 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:11 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:11 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:24 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:24 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:24 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:24 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:24 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:24 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:24 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:24 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:24 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:25 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:56:25 --> 404 Page Not Found: Janasadhanaorgin/assets
+ERROR - 2025-01-06 07:57:20 --> 404 Page Not Found: Back/pdf
+ERROR - 2025-01-06 08:31:44 --> 404 Page Not Found: Git/config
+ERROR - 2025-01-06 08:37:54 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-01-06 08:37:55 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2025-01-06 11:14:39 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-01-06 15:27:20 --> 404 Page Not Found: Well-known/traffic-advice
+ERROR - 2025-01-06 15:27:21 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-01-06 16:33:05 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-01-06 16:33:06 --> 404 Page Not Found: Faviconico/index
+ERROR - 2025-01-06 16:33:06 --> 404 Page Not Found: Adstxt/index
+ERROR - 2025-01-06 16:33:07 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-01-06 16:33:13 --> 404 Page Not Found: Faviconico/index
+ERROR - 2025-01-06 16:33:13 --> 404 Page Not Found: Adstxt/index
+ERROR - 2025-01-06 17:04:34 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2025-01-06 17:04:42 --> 404 Page Not Found: Sitemapxmlgz/index
+ERROR - 2025-01-06 17:48:22 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-01-06 17:59:38 --> 404 Page Not Found: Back/pdf
+ERROR - 2025-01-06 18:25:05 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-01-06 19:39:28 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-01-06 20:32:48 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 108
+ERROR - 2025-01-06 20:43:48 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2025-01-06 21:09:53 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-01-06 21:09:53 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-01-06 21:09:54 --> 404 Page Not Found: Wp-includes/wlwmanifest.xml
+ERROR - 2025-01-06 21:09:54 --> 404 Page Not Found: Xmlrpcphp/index
+ERROR - 2025-01-06 21:09:54 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-01-06 21:09:54 --> 404 Page Not Found: Blog/wp-includes
+ERROR - 2025-01-06 21:09:54 --> 404 Page Not Found: Web/wp-includes
+ERROR - 2025-01-06 21:09:55 --> 404 Page Not Found: Wordpress/wp-includes
+ERROR - 2025-01-06 21:09:55 --> 404 Page Not Found: Website/wp-includes
+ERROR - 2025-01-06 21:09:55 --> 404 Page Not Found: Wp/wp-includes
+ERROR - 2025-01-06 21:09:55 --> 404 Page Not Found: News/wp-includes
+ERROR - 2025-01-06 21:09:55 --> 404 Page Not Found: 2018/wp-includes
+ERROR - 2025-01-06 21:09:56 --> 404 Page Not Found: 2019/wp-includes
+ERROR - 2025-01-06 21:09:56 --> 404 Page Not Found: Shop/wp-includes
+ERROR - 2025-01-06 21:09:56 --> 404 Page Not Found: Wp1/wp-includes
+ERROR - 2025-01-06 21:09:56 --> 404 Page Not Found: Test/wp-includes
+ERROR - 2025-01-06 21:09:56 --> 404 Page Not Found: Media/wp-includes
+ERROR - 2025-01-06 21:09:57 --> 404 Page Not Found: Wp2/wp-includes
+ERROR - 2025-01-06 21:09:57 --> 404 Page Not Found: Site/wp-includes
+ERROR - 2025-01-06 21:09:57 --> 404 Page Not Found: Cms/wp-includes
+ERROR - 2025-01-06 21:09:57 --> 404 Page Not Found: Sito/wp-includes
+ERROR - 2025-01-06 21:30:55 --> 404 Page Not Found: Wp-loginphp/index
+ERROR - 2025-01-06 22:14:27 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-01-06 22:26:50 --> 404 Page Not Found: Involvementphp/index
+ERROR - 2025-01-06 22:36:56 --> 404 Page Not Found: Donatephp/index
+ERROR - 2025-01-06 23:01:15 --> Severity: Warning --> Undefined variable $data /home/janasadhanaorg/public_html/application/controllers/Home.php 16
+ERROR - 2025-01-06 23:03:29 --> 404 Page Not Found: Back/pdf
+ERROR - 2025-01-06 23:25:26 --> 404 Page Not Found: Activityphp/index

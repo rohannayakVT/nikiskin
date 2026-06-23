@@ -1,0 +1,42 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2021-03-11 07:11:00 --> 404 Page Not Found: Assets/dist
+ERROR - 2021-03-11 07:13:21 --> 404 Page Not Found: Assets/dist
+ERROR - 2021-03-11 07:13:31 --> 404 Page Not Found: admin/Dashboard/dashboard
+ERROR - 2021-03-11 08:30:05 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 08:32:30 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 08:38:24 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 08:39:17 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 13:39:30 --> 404 Page Not Found: Assets/dist
+ERROR - 2021-03-11 13:41:05 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 13:47:28 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 13:47:30 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 13:49:32 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 13:50:12 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 13:50:21 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 13:51:53 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 13:51:55 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 13:52:23 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 14:18:57 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 14:50:23 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 14:50:38 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 14:54:01 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 14:54:02 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 16:03:35 --> 404 Page Not Found: admin/Borrow/borrow_list
+ERROR - 2021-03-11 16:07:46 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 16:07:52 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 16:08:38 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 16:12:23 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 16:20:20 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 16:20:57 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 16:24:47 --> Severity: Parsing Error --> syntax error, unexpected end of file, expecting function (T_FUNCTION) C:\xampp\htdocs\library\adminlite\application\controllers\admin\borrow.php 9
+ERROR - 2021-03-11 16:25:05 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 16:25:08 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 16:26:12 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 16:26:27 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 16:27:55 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 16:28:14 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 16:29:01 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 16:33:24 --> 404 Page Not Found: admin/Borrow/index
+ERROR - 2021-03-11 16:33:39 --> 404 Page Not Found: Borrow/index
+ERROR - 2021-03-11 16:33:55 --> 404 Page Not Found: admin/Borrow/index

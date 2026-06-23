@@ -1,0 +1,33 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2024-02-26 05:04:50 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:06:28 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:06:58 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:07:37 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:09:17 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:09:56 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:10:25 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:10:48 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:11:06 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:12:18 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:13:10 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:13:22 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:14:02 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:17:37 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:17:49 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:17:53 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:18:00 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:39:49 --> 404 Page Not Found: Assets/dist
+ERROR - 2024-02-26 05:39:51 --> 404 Page Not Found: Assets/dist
+ERROR - 2024-02-26 05:40:47 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:41:27 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:42:36 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 05:43:13 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 06:13:05 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 06:13:34 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 06:14:05 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 06:14:26 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 06:15:16 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 06:15:45 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 06:16:13 --> 404 Page Not Found: Assets/jquery.dataTables.min.js
+ERROR - 2024-02-26 06:16:28 --> 404 Page Not Found: Assets/jquery.dataTables.min.js

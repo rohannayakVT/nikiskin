@@ -1,0 +1,30 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2026-02-18 05:04:39 --> 404 Page Not Found: Assets/dist
+ERROR - 2026-02-18 05:04:39 --> 404 Page Not Found: Assets/dist
+ERROR - 2026-02-18 05:04:56 --> 404 Page Not Found: Assets/img
+ERROR - 2026-02-18 05:04:56 --> 404 Page Not Found: Assets/css
+ERROR - 2026-02-18 05:04:56 --> 404 Page Not Found: Assets/fonts
+ERROR - 2026-02-18 05:04:57 --> 404 Page Not Found: Assets/css
+ERROR - 2026-02-18 05:04:57 --> 404 Page Not Found: Assets/fonts
+ERROR - 2026-02-18 05:04:58 --> 404 Page Not Found: Assets/img
+ERROR - 2026-02-18 05:04:58 --> 404 Page Not Found: Assets/css
+ERROR - 2026-02-18 05:04:58 --> 404 Page Not Found: Assets/css
+ERROR - 2026-02-18 05:04:58 --> 404 Page Not Found: Assets/img
+ERROR - 2026-02-18 05:04:58 --> 404 Page Not Found: Assets/css
+ERROR - 2026-02-18 05:04:58 --> 404 Page Not Found: Assets/img
+ERROR - 2026-02-18 05:04:58 --> 404 Page Not Found: Assets/img
+ERROR - 2026-02-18 05:04:58 --> 404 Page Not Found: Assets/css
+ERROR - 2026-02-18 05:04:58 --> 404 Page Not Found: Assets/css
+ERROR - 2026-02-18 05:04:58 --> 404 Page Not Found: Assets/css
+ERROR - 2026-02-18 05:04:58 --> 404 Page Not Found: Assets/css
+ERROR - 2026-02-18 05:04:59 --> 404 Page Not Found: Assets/img
+ERROR - 2026-02-18 05:04:59 --> 404 Page Not Found: Assets/css
+ERROR - 2026-02-18 05:04:59 --> 404 Page Not Found: Assets/css
+ERROR - 2026-02-18 05:06:08 --> 404 Page Not Found: Assets/css
+ERROR - 2026-02-18 05:06:08 --> 404 Page Not Found: Assets/css
+ERROR - 2026-02-18 05:06:08 --> 404 Page Not Found: Assets/css
+ERROR - 2026-02-18 05:06:08 --> 404 Page Not Found: Assets/img
+ERROR - 2026-02-18 05:06:08 --> 404 Page Not Found: Assets/css
+ERROR - 2026-02-18 05:06:08 --> 404 Page Not Found: Assets/css
+ERROR - 2026-02-18 05:06:09 --> 404 Page Not Found: Assets/css

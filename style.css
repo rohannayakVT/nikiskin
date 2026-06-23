@@ -1,0 +1,3205 @@
+.nikkis-clinic,
+.nikkis-clinic * {
+  box-sizing: border-box;
+}
+.nikkis-clinic {
+  background: var(--primary-p3, #fff9f6);
+  height: 8046px;
+  position: relative;
+  overflow: hidden;
+}
+.group {
+  width: 26.04%;
+  height: 14.19%;
+  position: absolute;
+  right: 2.35%;
+  left: 71.61%;
+  bottom: 18.25%;
+  top: 67.55%;
+  transform: translate(0px, -114.45px);
+  overflow: visible;
+}
+.frame-29 {
+  width: 1320px;
+  height: 667px;
+  position: absolute;
+  left: 0px;
+  top: 4594px;
+  overflow: hidden;
+}
+.rectangle-33 {
+  background: var(--primary-p2, #fcf3ee);
+  width: 1148px;
+  height: 691px;
+  position: absolute;
+  right: 172px;
+  top: 0px;
+}
+.our-clients-love-their-results {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --heading-h4-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h4-font-size, 36px);
+  line-height: var(--heading-h4-line-height, 130%);
+  font-weight: var(--heading-h4-font-weight, 700);
+  position: absolute;
+  left: calc(50% - 300px);
+  top: 100px;
+}
+.frame-28 {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  align-items: center;
+  justify-content: flex-start;
+  position: absolute;
+  left: -327px;
+  top: 197px;
+}
+.group-31 {
+  opacity: 0.5;
+  flex-shrink: 0;
+  width: 657px;
+  height: 296px;
+  position: static;
+}
+.rectangle-35 {
+  background: var(--primary-p3, #fff9f6);
+  width: 657px;
+  height: 296px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+.group-28 {
+  width: 390px;
+  height: 216px;
+  position: static;
+}
+.div {
+  color: #000000;
+  text-align: center;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: absolute;
+  left: 40px;
+  top: 40px;
+}
+.emma-t {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: absolute;
+  left: 40px;
+  top: 233px;
+}
+.i-m-so-grateful-i-found-glisten-my-skin-has-never-looked-this-good-the-anti-aging-treatments-are-gentle-but-powerful-i-finally-feel-comfortable-in-my-skin-again {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: absolute;
+  left: 40px;
+  top: 63px;
+  width: 390px;
+}
+.rectangle-34 {
+  border-radius: 0px 50px 0px 0px;
+  width: 157px;
+  height: 216px;
+  position: absolute;
+  left: 460px;
+  top: 40px;
+  object-fit: cover;
+}
+.group-29 {
+  flex-shrink: 0;
+  width: 657px;
+  height: 296px;
+  position: static;
+}
+.rectangle-352 {
+  background: var(--secondary-s3, #ffefd7);
+  width: 657px;
+  height: 296px;
+  position: absolute;
+  left: 687px;
+  top: 0px;
+}
+.div2 {
+  color: #000000;
+  text-align: center;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: absolute;
+  left: 727px;
+  top: 40px;
+}
+.emma-t2 {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: "ShipporiMincho-SemiBold", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  position: absolute;
+  left: 727px;
+  top: 233px;
+}
+.i-m-so-grateful-i-found-glisten-my-skin-has-never-looked-this-good-the-anti-aging-treatments-are-gentle-but-powerful-i-finally-feel-comfortable-in-my-skin-again2 {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: absolute;
+  left: 727px;
+  top: 63px;
+  width: 390px;
+}
+.rectangle-342 {
+  border-radius: 0px 50px 0px 0px;
+  width: 157px;
+  height: 216px;
+  position: absolute;
+  left: 1147px;
+  top: 40px;
+  object-fit: cover;
+}
+.group-30 {
+  opacity: 0.5;
+  flex-shrink: 0;
+  width: 657px;
+  height: 296px;
+  position: static;
+}
+.rectangle-353 {
+  background: var(--primary-p3, #fff9f6);
+  width: 657px;
+  height: 296px;
+  position: absolute;
+  left: 1374px;
+  top: 0px;
+}
+.div3 {
+  color: #000000;
+  text-align: center;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: absolute;
+  left: 1414px;
+  top: 40px;
+}
+.emma-t3 {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: absolute;
+  left: 1414px;
+  top: 233px;
+}
+.i-m-so-grateful-i-found-glisten-my-skin-has-never-looked-this-good-the-anti-aging-treatments-are-gentle-but-powerful-i-finally-feel-comfortable-in-my-skin-again3 {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: absolute;
+  left: 1414px;
+  top: 63px;
+  width: 390px;
+}
+.rectangle-343 {
+  border-radius: 0px 50px 0px 0px;
+  width: 157px;
+  height: 216px;
+  position: absolute;
+  left: 1834px;
+  top: 40px;
+  object-fit: cover;
+}
+.frame-34 {
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+  align-items: center;
+  justify-content: flex-start;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 4341px;
+}
+.frame-30 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 227px;
+  position: relative;
+}
+._5-000 {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --heading-h4-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h4-font-size, 36px);
+  line-height: var(--heading-h4-line-height, 130%);
+  font-weight: var(--heading-h4-font-weight, 700);
+  position: relative;
+  align-self: stretch;
+}
+.satisfied-clients-who-trust-us-with-their-skincare {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  align-self: stretch;
+}
+.frame-31 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 227px;
+  position: relative;
+}
+._10 {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --heading-h4-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h4-font-size, 36px);
+  line-height: var(--heading-h4-line-height, 130%);
+  font-weight: var(--heading-h4-font-weight, 700);
+  position: relative;
+  align-self: stretch;
+}
+.years-providing-expert-skincare-solutions {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  align-self: stretch;
+}
+.frame-32 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 227px;
+  position: relative;
+}
+._20-000 {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --heading-h4-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h4-font-size, 36px);
+  line-height: var(--heading-h4-line-height, 130%);
+  font-weight: var(--heading-h4-font-weight, 700);
+  position: relative;
+  align-self: stretch;
+}
+.transformative-treatments-completed-with-care {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  align-self: stretch;
+}
+.group2 {
+  height: auto;
+  position: absolute;
+  left: 583.93px;
+  top: 4333.23px;
+  transform: translate(-583.93px, -405.02px);
+  overflow: visible;
+}
+.frame-13 {
+  width: 1920px;
+  height: 799px;
+  position: absolute;
+  left: 0px;
+  top: 110px;
+  overflow: hidden;
+}
+.rectangle-12 {
+  background: var(--primary-p2, #fcf3ee);
+  /* width: 1920px; */
+  width:1517px;
+  height: 799px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+.group3 {
+  width: 0%;
+  height: 0%;
+  position: absolute;
+  right: 52.08%;
+  left: 47.92%;
+  bottom: 59.45%;
+  top: 40.55%;
+  transform: translate(0px, 0px);
+  overflow: visible;
+}
+.group4 {
+  width: 15.62%;
+  height: 85.22%;
+  position: absolute;
+  right: 84.38%;
+  left: 0%;
+  bottom: 14.78%;
+  top: 0%;
+  overflow: visible;
+}
+.group-2 {
+  position: absolute;
+  inset: 0;
+}
+.frame-10 {
+  background: var(--secondary-s1, #ff835a);
+  border-radius: 0px 20px 0px 0px;
+  padding: 14px 40px 14px 40px;
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 100px;
+  top: 661px;
+}
+.phone {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.book-an-appointment {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: "ShipporiMincho-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: relative;
+}
+.frame-7 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 460px;
+  position: absolute;
+  left: 100px;
+  top: 415px;
+}
+.glow-naturally-with-skinn-care {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --heading-h1-font-family,
+    "BeautiqueDisplay-Medium",
+    sans-serif
+  );
+  font-size: var(--heading-h1-font-size, 58px);
+  line-height: var(--heading-h1-line-height, 130%);
+  font-weight: var(--heading-h1-font-weight, 500);
+  position: relative;
+  width: 483px;
+}
+.our-skincare-line-is-crafted-with-pure-high-quality-ingredients-for-visible-results {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  width: 444px;
+}
+.rectangle-11 {
+  border-radius: 0px 0px 0px 300px;
+  /* width: 1300px; */
+  width: 891px;
+  height: 800px;
+  position: absolute;
+  left: 620px;
+  top: 109px;
+  object-fit: cover;
+}
+.header {
+  position: absolute;
+  inset: 0;
+}
+.frame-1618873087 {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  /* left: 1651px; */
+  left: 1164px;
+  top: 33px;
+}
+.phone-volume {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+._91-9876543210 {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: "ShipporiMincho-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: relative;
+}
+.frame-6 {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  align-items: center;
+  justify-content: flex-start;
+  position: absolute;
+  /* left: 783px; */
+  left: 402px;
+  top: 43px;
+}
+.home {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+}
+.about-us {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+}
+.feedback {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+}
+.frame-5 {
+  display: flex;
+  flex-direction: row;
+  gap: 2px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.contact-us {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+}
+.group-33 {
+  width: 79px;
+  height: 23px;
+  position: static;
+}
+.skin-care {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: absolute;
+  left: 152px;
+  top: 57px;
+}
+.frame-16 {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 665px;
+  position: absolute;
+  /* left: 628px; */
+  left: 428px;
+  top: 1049.41px;
+}
+.frame-15 {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.group-1 {
+  flex-shrink: 0;
+  width: 80px;
+  height: 80px;
+  position: relative;
+  overflow: visible;
+}
+.frame-14 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.the-ultimate-guide-to-radiant-beauty {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --heading-h4-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h4-font-size, 36px);
+  line-height: var(--heading-h4-line-height, 130%);
+  font-weight: var(--heading-h4-font-weight, 700);
+  position: relative;
+  align-self: stretch;
+}
+.at-skinn-care-we-believe-that-healthy-skin-starts-with-pure-effective-ingredients-our-journey-began-with-a-simple-mission {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: "ShipporiMincho-Medium", sans-serif;
+  font-size: 18px;
+  line-height: 130%;
+  font-weight: 500;
+  position: relative;
+  width: 513px;
+}
+.frame-11 {
+  background: var(--primary-p1, #512729);
+  border-radius: 0px 20px 0px 0px;
+  padding: 12px 40px 12px 40px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 173px;
+  height: 47px;
+  position: relative;
+}
+.group-5 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-13 {
+  background: var(--secondary-s4, #ffefd7);
+  border-radius: 200px;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 2px;
+  width: 380px;
+  height: 539px;
+  position: absolute;
+  /* left: 360px; */
+  left:143px;
+  top: 1426px;
+}
+.frame-20 {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 271px;
+  position: absolute;
+  left: 415px;
+  top: 1604px;
+}
+.vials {
+  flex-shrink: 0;
+  width: 70px;
+  height: 70px;
+  position: relative;
+  overflow: visible;
+  left:-210px;
+}
+.frame-17 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  left: -210px;
+}
+.clean-ingredients {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --heading-h6-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h6-font-size, 20px);
+  line-height: var(--heading-h6-line-height, 130%);
+  font-weight: var(--heading-h6-font-weight, 700);
+  position: relative;
+  align-self: stretch;
+}
+.we-prioritize-high-quality-natural-ingredients-that-are-safe-and-effective-for-your-skin {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  align-self: stretch;
+}
+.group-4 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-14 {
+  background: var(--secondary-s2, #fee0d9);
+  border-radius: 200px;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 2px;
+  width: 380px;
+  height: 539px;
+  position: absolute;
+  /* left: 770px; */
+  left: 573px;
+  top: 1426px;
+}
+.frame-21 {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 289px;
+  height: 191px;
+  position: absolute;
+  left: 816px;
+  top: 1600px;
+}
+.eye-dropper {
+  flex-shrink: 0;
+  width: 70px;
+  height: 70px;
+  position: relative;
+  overflow: visible;
+  left: -200px;
+}
+.frame-18 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  left: -190px;
+}
+.sustainable-beauty {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --heading-h6-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h6-font-size, 20px);
+  line-height: var(--heading-h6-line-height, 130%);
+  font-weight: var(--heading-h6-font-weight, 700);
+  position: relative;
+  align-self: stretch;
+}
+.our-eco-conscious-approach-ensures-that-our-products-are-kind-to-the-environment-and-your-skin {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  align-self: stretch;
+}
+.group-6 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-15 {
+  background: var(--primary-p2, #fcf3ee);
+  border-radius: 200px;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 2px;
+  width: 380px;
+  height: 539px;
+  position: absolute;
+  /* left: 1180px; */
+  left:1000px;
+  top: 1426px;
+}
+.frame-22 {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 289px;
+  position: absolute;
+  left: 1226px;
+  top: 1604px;
+}
+.shield-check {
+  flex-shrink: 0;
+  width: 70px;
+  height: 70px;
+  position: relative;
+  overflow: visible;
+  left:-180px;
+}
+.frame-19 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  left: -180px;
+}
+.dermatologist-approved {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --heading-h6-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h6-font-size, 20px);
+  line-height: var(--heading-h6-line-height, 130%);
+  font-weight: var(--heading-h6-font-weight, 700);
+  position: relative;
+  align-self: stretch;
+}
+.each-formula-is-rigorously-tested-for-purity-and-efficacy-so-you-can-trust-what-goes-on-your-skin {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  align-self: stretch;
+}
+.group-11 {
+  position: absolute;
+  inset: 0;
+}
+.group-9 {
+  width: 478px;
+  height: 82px;
+  position: static;
+}
+.frame-23 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 478px;
+  height: 82px;
+  position: absolute;
+  left: 2004px;
+  top: 3025.96px;
+}
+.group5 {
+  height: auto;
+  position: absolute;
+  /* left: 1570px; */
+  left: 1062px;
+  top: 911.04px;
+  overflow: visible;
+}
+.group-26 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-142 {
+  background: var(--secondary-s2, #fee0d9);
+  border-radius: 200px;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 2px;
+  width: 222px;
+  height: 1200px;
+  position: absolute;
+  /* left: 356px; */
+  left: 150px;
+  top: 4191px;
+  transform-origin: 0 0;
+  transform: rotate(-90deg) scale(1, 1);
+}
+.frame-25 {
+  background: var(--secondary-s1, #ff835a);
+  border-radius: 0px 20px 0px 0px;
+  padding: 12px 40px 12px 40px;
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  /* left: 1199px; */
+  left: 986px;
+  top: 4056px;
+}
+.phone2 {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.schedule-appointment {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: "ShipporiMincho-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: relative;
+  width: 182px;
+}
+.frame-24 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 489px;
+  position: absolute;
+  /* left: 452px; */
+  left: 242px;
+  top: 4024px;
+}
+.ready-for-radiant-skin {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --heading-h3-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h3-font-size, 42px);
+  line-height: var(--heading-h3-line-height, 130%);
+  font-weight: var(--heading-h3-font-weight, 700);
+  position: relative;
+  align-self: stretch;
+}
+.book-your-personalized-skincare-session-today-and-discover-your-natural-glow {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  align-self: stretch;
+}
+.group-25 {
+  position: absolute;
+  inset: 0;
+}
+.see-the-transformation {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --heading-h3-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h3-font-size, 42px);
+  line-height: var(--heading-h3-line-height, 130%);
+  font-weight: var(--heading-h3-font-weight, 700);
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 3306px;
+}
+.group-24 {
+  width: 1190px;
+  height: 405px;
+  position: static;
+}
+.group-27 {
+  width: 60px;
+  height: 60px;
+  position: static;
+}
+.ellipse-4 {
+  background: var(--secondary-s3, #ffefd7);
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  left: 1490px;
+  top: 3585px;
+}
+.frame {
+  width: 30px;
+  height: 30px;
+  position: absolute;
+  left: 1505px;
+  top: 3600px;
+  overflow: visible;
+}
+.group-22 {
+  width: 60px;
+  height: 60px;
+  position: static;
+}
+.ellipse-42 {
+  background: var(--secondary-s3, #ffefd7);
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  left: 420px;
+  top: 3585px;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(-1, 1);
+}
+.frame2 {
+  width: 30px;
+  height: 30px;
+  position: absolute;
+  left: 405px;
+  top: 3600px;
+  overflow: visible;
+}
+.group-20 {
+  width: 483px;
+  height: 405px;
+  position: static;
+}
+.frame-27 {
+  background: var(--secondary-s1, #ff835a);
+  border-radius: 20px 20px 20px 0px;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+  width: 170px;
+  position: absolute;
+  /* left: 620px; */
+  left: 423px;
+  top: 3411px;
+}
+.face-smile {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  position: relative;
+  overflow: visible;
+}
+.face-treatments {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: "ShipporiMincho-Medium", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  position: relative;
+}
+.group-222 {
+  width: 483px;
+  height: 353px;
+  position: static;
+}
+.frame-1321314166 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 483px;
+  position: absolute;
+  left: 463px;
+  top: 3463px;
+}
+.group-19 {
+  flex-shrink: 0;
+  width: 239px;
+  height: 353px;
+  position: static;
+}
+.rectangle-30 {
+  border-radius: 100px 100px 100px 0px;
+  width: 239px;
+  height: 312px;
+  position: absolute;
+  /* left: 0px; */
+  left: -221px;
+  top: 0px;
+  object-fit: cover;
+}
+.before {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --heading-h6-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h6-font-size, 20px);
+  line-height: var(--heading-h6-line-height, 130%);
+  font-weight: var(--heading-h6-font-weight, 700);
+  position: absolute;
+  /* left: 84px; */
+  left: -177px;
+  top: 327px;
+}
+.group-18 {
+  flex-shrink: 0;
+  width: 239px;
+  height: 353px;
+  position: static;
+}
+.rectangle-28 {
+  border-radius: 100px 0px 0px 0px;
+  width: 239px;
+  height: 312px;
+  position: absolute;
+  /* left: 244px; */
+  top: 0px;
+  left: 35px;
+  object-fit: cover;
+}
+.after {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --heading-h6-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h6-font-size, 20px);
+  line-height: var(--heading-h6-line-height, 130%);
+  font-weight: var(--heading-h6-font-weight, 700);
+  position: absolute;
+  /* left: 336px; */
+  left: 93px;
+  top: 327px;
+}
+.group-21 {
+  width: 483px;
+  height: 405px;
+  position: static;
+}
+.frame-272 {
+  background: var(--secondary-s1, #ff835a);
+  border-radius: 20px 20px 20px 0px;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+  width: 170px;
+  position: absolute;
+  /* left: 1133px; */
+  left : 915px;
+  top: 3411px;
+}
+.face-smile2 {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  position: relative;
+  overflow: visible;
+}
+.group-23 {
+  width: 483px;
+  height: 353px;
+  position: static;
+}
+.frame-1321314167 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 483px;
+  position: absolute;
+  left: 976px;
+  top: 3463px;
+}
+.frame-35 {
+  border-radius: 0px 0px 200px 0px;
+  width: 770px;
+  height: 667px;
+  position: absolute;
+  left: 1150px;
+  top: 4594px;
+  overflow: hidden;
+}
+.rectangle-31 {
+  background: var(--primary-p1, #512729);
+  width: 772px;
+  height: 667px;
+  position: absolute;
+  right: -2px;
+  top: 0px;
+}
+.frame-1618873093 {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 40px;
+  top: 90px;
+}
+.badge {
+  flex-shrink: 0;
+  width: 50px;
+  height: 50px;
+  position: relative;
+  overflow: visible;
+}
+.certifications {
+  color: var(--secondary-s1, #ff835a);
+  text-align: left;
+  font-family: var(
+    --heading-h4-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h4-font-size, 36px);
+  line-height: var(--heading-h4-line-height, 130%);
+  font-weight: var(--heading-h4-font-weight, 700);
+  position: relative;
+}
+.image-6 {
+  width: 250px;
+  height: 150px;
+  position: absolute;
+  left: 50px;
+  top: 197px;
+  object-fit: cover;
+}
+.image-7 {
+  width: 250px;
+  height: 150px;
+  position: absolute;
+  left: 50px;
+  top: 357px;
+  object-fit: cover;
+}
+.group6 {
+  width: 75.45%;
+  height: 112.16%;
+  position: absolute;
+  right: -13.12%;
+  left: 37.66%;
+  bottom: -12.16%;
+  top: 0%;
+  overflow: visible;
+}
+.text {
+  color: #000000;
+  text-align: left;
+  font-family: "ShipporiMincho-Medium", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  position: absolute;
+  left: 705px;
+  top: 4224px;
+  width: 1px;
+  height: 1px;
+}
+.group-282 {
+  position: absolute;
+  inset: 0;
+}
+.ellipse-43 {
+  background: var(--secondary-s1, #ff835a);
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  left: 430px;
+  top: 5117px;
+}
+.frame3 {
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  left: 443px;
+  top: 5130px;
+  overflow: visible;
+}
+.group-223 {
+  position: absolute;
+  inset: 0;
+}
+.ellipse-44 {
+  background: var(--secondary-s1, #ff835a);
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  left: 410px;
+  top: 5117px;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(-1, 1);
+}
+.frame4 {
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  /* left: 397px; */
+  left:373px;
+  top: 5130px;
+  overflow: visible;
+}
+.skincare-tips-insights {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --heading-h3-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h3-font-size, 42px);
+  line-height: var(--heading-h3-line-height, 130%);
+  font-weight: var(--heading-h3-font-weight, 700);
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 6136px;
+}
+.rectangle-36 {
+  background: var(--secondary-s2, #fee0d9);
+  border-radius: 0px 0px 200px 0px;
+  width: 583px;
+  height: 575px;
+  position: absolute;
+  /* left: 977px; */
+  left: 848px;
+  top: 5411px;
+}
+.frame-38 {
+  background: var(--primary-p2, #fcf3ee);
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 226px;
+  position: absolute;
+  /* left: 1027px; */
+  left: 908px;
+  top: 5541px;
+}
+.user {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.full-name {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+}
+.frame-40 {
+  background: var(--primary-p2, #fcf3ee);
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 226px;
+  position: absolute;
+  /* left: 1283px; */
+  left: 1161px;
+  top: 5541px;
+}
+.phone3 {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.phone-number {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+}
+.frame-41 {
+  background: var(--primary-p2, #fcf3ee);
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 226px;
+  position: absolute;
+  /* left: 1027px; */
+  left: 908px;
+  top: 5604px;
+}
+.mm-dd-yyyy {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+}
+.calendar-days {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.frame-43 {
+  background: var(--primary-p2, #fcf3ee);
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 226px;
+  position: absolute;
+  /* left: 1283px; */
+  left: 1160px;
+  top: 5604px;
+}
+.envelope {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.email {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+}
+.frame-39 {
+  background: var(--primary-p2, #fcf3ee);
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 226px;
+  position: absolute;
+  /* left: 1027px; */
+  left: 909px;
+  top: 5667px;
+}
+.select-service {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  width: 176px;
+}
+.frame5 {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.frame-44 {
+  background: var(--primary-p2, #fcf3ee);
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 482px;
+  height: 118px;
+  position: absolute;
+  /* left: 1027px; */
+  left: 910px;
+  top: 5731px;
+}
+.pen-to-square {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.message {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  width: 176px;
+}
+.frame-42 {
+  background: var(--primary-p2, #fcf3ee);
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 226px;
+  position: absolute;
+  /* left: 1283px; */
+  left: 1160px;
+  top: 5667px;
+}
+.clock {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+._06-00-am {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+}
+.book-an-appointment2 {
+  color: var(--primary-p1, #512729);
+  text-align: center;
+  font-family: var(
+    --heading-h6-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h6-font-size, 20px);
+  line-height: var(--heading-h6-line-height, 130%);
+  font-weight: var(--heading-h6-font-weight, 700);
+  position: absolute;
+  /* left: 50%; */
+  left:76%;
+  translate: -50%;
+  top: 5461px;
+}
+.frame-26 {
+  background: var(--secondary-s1, #ff835a);
+  border-radius: 0px 20px 0px 0px;
+  padding: 12px 40px 12px 40px;
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  /* left: 1027px; */
+  left: 913px;
+  top: 5889px;
+}
+.send {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.submit {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: "ShipporiMincho-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: relative;
+}
+.frame-48 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 380px;
+  position: absolute;
+  left: 360px;
+  top: 6252px;
+}
+.rectangle-37 {
+  border-radius: 100px 0px 0px 0px;
+  flex-shrink: 0;
+  width: 380px;
+  height: 439px;
+  position: relative;
+  object-fit: cover;
+  left: -197px;
+}
+.frame-45 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.the-ultimate-guide-to-winter-skincare {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --heading-h6-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h6-font-size, 20px);
+  line-height: var(--heading-h6-line-height, 130%);
+  font-weight: var(--heading-h6-font-weight, 700);
+  position: relative;
+  align-self: stretch;
+  left: -198px;
+}
+.frame-49 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 380px;
+  position: absolute;
+  left: 770px;
+  top: 6252px;
+}
+.rectangle-38 {
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 439px;
+  position: relative;
+  object-fit: cover;
+  left: -194px;
+}
+.frame-46 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  left:-196px;
+}
+.top-5-anti-aging-ingredients-you-need-to-know {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --heading-h6-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h6-font-size, 20px);
+  line-height: var(--heading-h6-line-height, 130%);
+  font-weight: var(--heading-h6-font-weight, 700);
+  position: relative;
+  align-self: stretch;
+}
+.frame-1618873095 {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 381px;
+  position: relative;
+}
+.frame-1618873096 {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.calendar-days2 {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.frame-1618873094 {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 380px;
+  position: relative;
+}
+.november-3-2024 {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  flex: 1;
+}
+.rectangle-40 {
+  border-radius: 0px 100px 0px 0px;
+  width: 496px;
+  height: 405px;
+  position: absolute;
+  /* left: 347px; */
+  left: 106px;
+  top: 5482px;
+  object-fit: cover;
+}
+.frame-50 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 380px;
+  position: absolute;
+  left: 1180px;
+  top: 6252px;
+}
+.rectangle-39 {
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 439px;
+  position: relative;
+  object-fit: cover;
+  left: -194px;
+}
+.frame-47 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  left: -196px;
+}
+.common-skincare-myths-debunked {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --heading-h6-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h6-font-size, 20px);
+  line-height: var(--heading-h6-line-height, 130%);
+  font-weight: var(--heading-h6-font-weight, 700);
+  position: relative;
+  align-self: stretch;
+}
+.calendar-days3 {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.group-32 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-41 {
+  width: 291px;
+  height: 355px;
+  position: absolute;
+  left: -88px;
+  top: 6945px;
+  object-fit: cover;
+}
+.rectangle-42 {
+  border-radius: 0px 100px 0px 0px;
+  width: 291px;
+  height: 355px;
+  position: absolute;
+  left: 213px;
+  top: 6945px;
+  object-fit: cover;
+}
+.rectangle-43 {
+  width: 291px;
+  height: 355px;
+  position: absolute;
+  left: 514px;
+  top: 6945px;
+  filter: blur(4px);
+  object-fit: cover;
+}
+.rectangle-44 {
+  border-radius: 100px 0px 0px 0px;
+  width: 291px;
+  height: 355px;
+  position: absolute;
+  left: 815px;
+  top: 6945px;
+  object-fit: cover;
+}
+.rectangle-45 {
+  width: 291px;
+  height: 355px;
+  position: absolute;
+  left: 1116px;
+  top: 6945px;
+  object-fit: cover;
+}
+.rectangle-46 {
+  border-radius: 0px 0px 100px 0px;
+  width: 291px;
+  height: 355px;
+  position: absolute;
+  left: 1417px;
+  top: 6945px;
+  object-fit: cover;
+}
+.rectangle-47 {
+  /* width: 291px; */
+  width:202px;
+  height: 355px;
+  position: absolute;
+  left: 1718px;
+  top: 6945px;
+  object-fit: cover;
+}
+.frame-1321314229 {
+  background: var(--primary-p1, #512729);
+  /* width: 1920px; */
+  width:1806px;
+  height: 746px;
+  position: absolute;
+  left: 0px;
+  top: 7300px;
+  overflow: hidden;
+  margin-left: -190px;
+}
+.group7 {
+  width: 26.04%;
+  height: 66.93%;
+  position: absolute;
+  right: -2.55%;
+  left: 76.51%;
+  bottom: -3.39%;
+  top: 36.46%;
+  overflow: visible;
+}
+.group-332 {
+  position: absolute;
+  inset: 0;
+}
+.skin-care2 {
+  color: var(--secondary-s1, #ff835a);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: absolute;
+  left: 416px;
+  top: 157px;
+}
+.all-right-reserver-by-victor-technology {
+  color: var(--color-white, #ffffff);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: absolute;
+  left: 360px;
+  top: 691px;
+  width: 403px;
+}
+.frame-1171276206 {
+  border-radius: 50px;
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 325px;
+  position: absolute;
+  left: 1235px;
+  top: 691px;
+}
+.terms-conditions {
+  color: var(--color-white, #ffffff);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  opacity: 0.8;
+  position: relative;
+}
+.privacy-policy {
+  color: var(--color-white, #ffffff);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  opacity: 0.8;
+  position: relative;
+}
+.group-1171276009 {
+  position: absolute;
+  inset: 0;
+}
+.pages {
+  color: var(--secondary-s2, #fee0d9);
+  text-align: left;
+  font-family: var(
+    --heading-h6-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h6-font-size, 20px);
+  line-height: var(--heading-h6-line-height, 130%);
+  font-weight: var(--heading-h6-font-weight, 700);
+  position: absolute;
+  left: 360px;
+  top: 297px;
+  width: 189px;
+}
+.frame-1171276005 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 189px;
+  position: absolute;
+  left: 360px;
+  top: 342px;
+}
+.home2 {
+  color: var(--secondary-s2, #fee0d9);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  align-self: stretch;
+}
+.frame-322 {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.about-us2 {
+  color: var(--secondary-s2, #fee0d9);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  width: 171px;
+}
+.feedback2 {
+  color: var(--secondary-s2, #fee0d9);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  align-self: stretch;
+}
+.contact {
+  color: var(--secondary-s2, #fee0d9);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  align-self: stretch;
+}
+.blog-detail {
+  color: var(--secondary-s2, #fee0d9);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: absolute;
+  left: 579px;
+  top: 346px;
+  width: 214px;
+}
+.group-1171276011 {
+  position: absolute;
+  inset: 0;
+}
+.services {
+  color: var(--secondary-s2, #fee0d9);
+  text-align: left;
+  font-family: var(
+    --heading-h6-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h6-font-size, 20px);
+  line-height: var(--heading-h6-line-height, 130%);
+  font-weight: var(--heading-h6-font-weight, 700);
+  position: absolute;
+  left: 802px;
+  top: 297px;
+  width: 171px;
+}
+.frame-1321314165 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 214px;
+  position: absolute;
+  left: 802px;
+  top: 342px;
+}
+.custom-facials {
+  color: var(--secondary-s2, #fee0d9);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.anti-aging-treatments {
+  color: var(--secondary-s2, #fee0d9);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.acne-solutions {
+  color: var(--secondary-s2, #fee0d9);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.hydration-therapy {
+  color: var(--secondary-s2, #fee0d9);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.skin-resurfacing {
+  color: var(--secondary-s2, #fee0d9);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.specialty-treatments {
+  color: var(--secondary-s2, #fee0d9);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.group-1171276010 {
+  position: absolute;
+  inset: 0;
+}
+.locations {
+  color: var(--secondary-s2, #fee0d9);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: absolute;
+  left: 579px;
+  top: 383px;
+  width: 214px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.services2 {
+  color: var(--secondary-s2, #fee0d9);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: absolute;
+  left: 579px;
+  top: 420px;
+  width: 214px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.fa-qs {
+  color: var(--secondary-s2, #fee0d9);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: absolute;
+  left: 579px;
+  top: 457px;
+  width: 214px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.group-1171276007 {
+  position: absolute;
+  inset: 0;
+}
+.contact-us2 {
+  color: var(--secondary-s2, #fee0d9);
+  text-align: left;
+  font-family: var(
+    --heading-h6-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h6-font-size, 20px);
+  line-height: var(--heading-h6-line-height, 130%);
+  font-weight: var(--heading-h6-font-weight, 700);
+  position: absolute;
+  left: 1340px;
+  top: 297px;
+  width: 174.03px;
+}
+.group-11712760112 {
+  width: 209px;
+  height: 24px;
+  position: static;
+}
+.frame6 {
+  opacity: 0.9;
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  left: 1340px;
+  top: 342.5px;
+  overflow: visible;
+}
+._91-98765432102 {
+  color: var(--primary-p2, #fcf3ee);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  opacity: 0.9;
+  position: absolute;
+  left: 1369px;
+  top: 343px;
+  width: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.frame7 {
+  opacity: 0.9;
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  left: 1340px;
+  top: 383px;
+  overflow: visible;
+}
+.info-example-com {
+  color: var(--primary-p2, #fcf3ee);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  opacity: 0.9;
+  position: absolute;
+  left: 1369px;
+  top: 383px;
+  width: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.frame8 {
+  opacity: 0.9;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 24px;
+  height: auto;
+  position: absolute;
+  left: 1340px;
+  top: 422px;
+  overflow: visible;
+}
+.pahala-and-acharya-vhiar-bbsr {
+  color: var(--primary-p2, #fcf3ee);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  opacity: 0.9;
+  position: absolute;
+  left: 1369px;
+  top: 424px;
+  width: 191px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.group-1171276012 {
+  position: absolute;
+  inset: 0;
+}
+.social {
+  color: var(--secondary-s2, #fee0d9);
+  text-align: left;
+  font-family: var(
+    --heading-h6-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h6-font-size, 20px);
+  line-height: var(--heading-h6-line-height, 130%);
+  font-weight: var(--heading-h6-font-weight, 700);
+  position: absolute;
+  left: 1098px;
+  top: 297px;
+  width: 174.03px;
+}
+.frame-1618873086 {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 209px;
+  position: absolute;
+  left: 1098px;
+  top: 343px;
+}
+.frame-1171276011 {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.instagram {
+  opacity: 0.9;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.instagram2 {
+  color: var(--primary-p2, #fcf3ee);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  opacity: 0.9;
+  position: relative;
+  width: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.frame-1171276012 {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.facebook {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.facebook2 {
+  color: var(--primary-p2, #fcf3ee);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  opacity: 0.9;
+  position: relative;
+  width: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.frame-1171276013 {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.twitter-x {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.twitter {
+  color: var(--primary-p2, #fcf3ee);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  opacity: 0.9;
+  position: relative;
+  width: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.frame-252 {
+  background: var(--secondary-s1, #ff835a);
+  border-radius: 0px 20px 0px 0px;
+  padding: 12px 30px 12px 30px;
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 1303px;
+  top: 131px;
+}
+.phone4 {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.schedule-appointment2 {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: "ShipporiMincho-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: relative;
+}
+.we-like-to-think-that-we-are-an-extraordinary-practice-that-is-all-about-you-your-potential-your-comfort-your-health-and-your-individuality-you-are-important-to-us-and-we-strive-to-help-you-in-every-and-any-way-that-we-can {
+  color: var(--primary-p2, #fcf3ee);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: absolute;
+  left: 549px;
+  top: 108px;
+  width: 460px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.group8 {
+  width: 15.63%;
+  height: 91.27%;
+  position: absolute;
+  right: 84.37%;
+  left: 0%;
+  bottom: 8.73%;
+  top: 0%;
+  overflow: visible;
+}
+.logo-nikis-skin-care-clinic-1 {
+  width: 115.04px;
+  height: 100px;
+  position: absolute;
+  left: 287px;
+  top: 89px;
+  object-fit: cover;
+}
+.rectangle-16 {
+  background: var(--primary-p1, #512729);
+  width: 1920px;
+  height: 979px;
+  position: absolute;
+  /* left: 0px; */
+  left: -407px;
+  top: 2115px;
+}
+.group9 {
+  width: 27.43%;
+  height: 13.14%;
+  position: absolute;
+  right: 59.29%;
+  left: 13.28%;
+  bottom: 60.08%;
+  top: 26.78%;
+  transform: translate(-254.94px, 0px);
+  overflow: visible;
+}
+.frame-112 {
+  background: var(--primary-p2, #fcf3ee);
+  border-radius: 0px 20px 0px 0px;
+  padding: 12px 40px 12px 40px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  /* left: 1350px; */
+  left: 1186px;
+  top: 2287px;
+}
+.frame-1618873091 {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.view-all-services {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: "ShipporiMincho-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: relative;
+}
+.chevron-right {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.our-skincare-services {
+  color: var(--secondary-s1, #ff835a);
+  text-align: left;
+  font-family: var(
+    --heading-h3-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h3-font-size, 42px);
+  line-height: var(--heading-h3-line-height, 130%);
+  font-weight: var(--heading-h3-font-weight, 700);
+  position: absolute;
+  /* left: 360px; */
+  left: 50px;
+  top: 2255px;
+  width: 410px;
+}
+.group10 {
+  height: auto;
+  position: absolute;
+  /* left: 1428px; */
+  left: 979px;
+  top: 2508px;
+  overflow: visible;
+}
+.whether-you-re-new-to-skincare-or-a-seasoned-pro-our-services-are-here-to-help-you-achieve-your-healthiest-skin-explore-our-tailored-offerings-below {
+  color: var(--secondary-s1, #ff835a);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: absolute;
+  /* left: 819px; */
+  left: 481px;
+  top: 2276px;
+  width: 434px;
+}
+.group-14 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-18 {
+  border-radius: 100px 0px 0px 0px;
+  border-style: solid;
+  border-color: #683332;
+  border-width: 0px 1px 0px 0px;
+  width: 483px;
+  height: 679px;
+  position: absolute;
+  /* left: 360px; */
+  left: 29px;
+  top: 2415px;
+  object-fit: cover;
+}
+.group-7 {
+  width: 483px;
+  height: 152px;
+  position: static;
+}
+.rectangle-22 {
+  background: var(--secondary-s4, #ffefd7);
+  border-radius: 0px 100px 0px 0px;
+  width: 483px;
+  height: 152px;
+  position: absolute;
+  /* left: 360px; */
+  left: 29px;
+  top: 2942px;
+}
+.frame-232 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 414px;
+  position: absolute;
+  left: 390px;
+  top: 2977px;
+}
+.frame-233 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 414px;
+  position: relative;
+  left: -326px;
+}
+.face-treatments2 {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --heading-h6-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h6-font-size, 20px);
+  line-height: var(--heading-h6-line-height, 130%);
+  font-weight: var(--heading-h6-font-weight, 700);
+  position: relative;
+  align-self: stretch;
+}
+.hydrating-facials-deeply-nourishing-facials-designed-to-hydrate-and-refresh-the-skin {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  width: 414px;
+}
+.group-15 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-19 {
+  border-radius: 100px 0px 0px 0px;
+  border-style: solid;
+  border-color: var(--primary-p1, #512729);
+  border-width: 0px 1px 0px 0px;
+  width: 483px;
+  height: 679px;
+  position: absolute;
+  /* left: 844px; */
+  left: 518px;
+  top: 2415px;
+  object-fit: cover;
+}
+.group-8 {
+  width: 483px;
+  height: 152px;
+  position: static;
+}
+.rectangle-222 {
+  background: var(--primary-p2, #fcf3ee);
+  border-radius: 0px 100px 0px 0px;
+  width: 483px;
+  height: 152px;
+  position: absolute;
+  /* left: 844px; */
+  left: 519px;
+  top: 2942px;
+}
+.frame-234 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 411px;
+  position: absolute;
+  /* left: 874px; */
+  left: 553px;
+  top: 2972px;
+}
+.body-treatments {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --heading-h6-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h6-font-size, 20px);
+  line-height: var(--heading-h6-line-height, 130%);
+  font-weight: var(--heading-h6-font-weight, 700);
+  position: relative;
+  align-self: stretch;
+}
+.body-contouring-non-surgical-treatments-to-tighten-and-tone-the-skin-reducing-cellulite {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  width: 411px;
+}
+.group-10 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-20 {
+  border-radius: 100px 0px 0px 0px;
+  border-style: solid;
+  border-color: var(--primary-p1, #512729);
+  border-width: 0px 1px 0px 0px;
+  width: 483px;
+  height: 679px;
+  position: absolute;
+  left: 1007px;
+  top: 2415px;
+  object-fit: cover;
+}
+.group-92 {
+  width: 483px;
+  height: 162.02px;
+  position: static;
+}
+.rectangle-223 {
+  background: var(--secondary-s2, #fee0d9);
+  border-radius: 0px 100px 0px 0px;
+  width: 483px;
+  height: 162.02px;
+  position: absolute;
+  /* left: 1328px; */
+  left: 1007px;
+  top: 2931.98px;
+}
+.frame-235 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 416px;
+  position: absolute;
+  left: 1036px;
+  top: 2964px;
+}
+.hydration-therapy2 {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --heading-h6-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h6-font-size, 20px);
+  line-height: var(--heading-h6-line-height, 130%);
+  font-weight: var(--heading-h6-font-weight, 700);
+  position: relative;
+  align-self: stretch;
+}
+.breast-lift-enhances-and-lifts-breast-contours-for-a-firmer-appearance {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  width: 414px;
+}
+.group-35 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-202 {
+  border-radius: 100px 0px 0px 0px;
+  border-style: solid;
+  border-color: var(--primary-p1, #512729);
+  border-width: 0px 1px 0px 0px;
+  width: 538px;
+  height: 679px;
+  position: absolute;
+  left: 1974px;
+  top: 2415px;
+  object-fit: cover;
+}
+.group-93 {
+  width: 538px;
+  height: 162.02px;
+  position: static;
+}
+.rectangle-224 {
+  background: var(--primary-p2, #fcf3ee);
+  border-radius: 0px 100px 0px 0px;
+  width: 538px;
+  height: 162.02px;
+  position: absolute;
+  left: 1974px;
+  top: 2931.98px;
+}
+.frame-236 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 478px;
+  position: absolute;
+  left: 2004px;
+  top: 2963.96px;
+}
+.advanced-skin-treatments {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --heading-h6-font-family,
+    "BeautiqueDisplay-Bold",
+    sans-serif
+  );
+  font-size: var(--heading-h6-font-size, 20px);
+  line-height: var(--heading-h6-line-height, 130%);
+  font-weight: var(--heading-h6-font-weight, 700);
+  position: relative;
+  align-self: stretch;
+}
+.oxygen-facials-hydrating-treatment-using-oxygen-infusion-for-brighter-healthier-skin {
+  color: var(--primary-p1, #512729);
+  text-align: left;
+  font-family: var(
+    --body-18-px-or-130-font-family,
+    "ShipporiMincho-Medium",
+    sans-serif
+  );
+  font-size: var(--body-18-px-or-130-font-size, 16px);
+  font-weight: var(--body-18-px-or-130-font-weight, 500);
+  position: relative;
+  width: 482px;
+}
+.frame-1321314228 {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 93px;
+  position: absolute;
+  left: 613px;
+  top: 7082px;
+}
+.frame9 {
+  flex-shrink: 0;
+  width: 50px;
+  height: 50px;
+  position: relative;
+  overflow: visible;
+}
+.frame-1618873090 {
+  display: flex;
+  flex-direction: row;
+  gap: 0px;
+  align-items: center;
+  justify-content: flex-start;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 1327px;
+}
+.frame-1618873092 {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 117px;
+  position: relative;
+  top: -24px;
+}
+.frame-1618873089 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 93px;
+  position: relative;
+}
+.frame-1618873088 {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.learn-more {
+  color: var(--secondary-s1, #ff835a);
+  text-align: left;
+  font-family: "ShipporiMincho-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: relative;
+  flex: 1;
+}
+.chevron-right2 {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.frame-16188730952 {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 381px;
+  position: absolute;
+  left: 359px;
+  top: 6736px;
+}
+.calendar-days4 {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.logo-nikis-skin-care-clinic-12 {
+  width: 86.28px;
+  height: 75px;
+  position: absolute;
+  left: 54px;
+  top: 20px;
+  object-fit: cover;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media(max-width:768px) {
+  .nikkis-clinic {
+  }
+  .glow-naturally-with-skinn-care {
+    font-size: 23px;
+    margin-left: -50px;
+  }
+  .our-skincare-line-is-crafted-with-pure-high-quality-ingredients-for-visible-results{
+    margin-left: -30px;
+    width:290px;
+  }
+  .frame-10 {
+    margin-left: -50px;
+  }
+  .frame-1321314229 {
+    height:1400px;
+  }
+  #logo_logo {
+    height: 80px;
+    width: 90px;
+    margin-left: -250px;
+  }
+}
